@@ -1685,6 +1685,36 @@
 /obj/structure/filingcabinet/medical,
 /turf/open/floor/carpet,
 /area/centcom/syndicate_mothership/control)
+"aes" = (
+/obj/machinery/conveyor/auto{
+	dir = 1
+	},
+/mob/living/basic/mining/wolf{
+	faction = list("Deathsquad");
+	name = "hound";
+	desc = "A trained attack hound."
+	},
+/mob/living/basic/mining/wolf{
+	faction = list("Deathsquad");
+	name = "hound";
+	desc = "A trained attack hound."
+	},
+/mob/living/basic/mining/wolf{
+	faction = list("Deathsquad");
+	name = "hound";
+	desc = "A trained attack hound."
+	},
+/mob/living/basic/mining/wolf{
+	faction = list("Deathsquad");
+	name = "hound";
+	desc = "A trained attack hound."
+	},
+/mob/living/basic/bot/cleanbot{
+	faction = list("neutral","silicon","turret","Deathsquad")
+	},
+/obj/machinery/light/small/directional/east,
+/turf/open/floor/plating/rust,
+/area/centcom/central_command_areas/adminroom)
 "aet" = (
 /obj/effect/turf_decal/siding/green{
 	dir = 6
@@ -19075,13 +19105,6 @@
 /obj/effect/turf_decal/sand/plating,
 /turf/open/misc/asteroid,
 /area/centcom/central_command_areas/admin)
-"beE" = (
-/obj/structure/disposalpipe/segment{
-	dir = 6
-	},
-/obj/structure/lattice,
-/turf/open/space/basic,
-/area/space/nearstation)
 "beN" = (
 /obj/structure/bed/maint{
 	desc = "An old grubby mattress. It appears to have had coffee spilled all over it."
@@ -19095,16 +19118,6 @@
 /obj/structure/flora/bush/large/style_3,
 /turf/open/floor/grass,
 /area/centcom/central_command_areas/evacuation)
-"bhv" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 1
-	},
-/obj/machinery/light/directional/north,
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/turf/open/floor/wood/parquet,
-/area/centcom/central_command_areas/adminroom)
 "bhx" = (
 /obj/structure/bookcase/random/nonfiction,
 /turf/open/floor/wood/large,
@@ -19243,6 +19256,11 @@
 /obj/effect/mapping_helpers/airlock/access/any/admin/general,
 /turf/open/indestructible/plating,
 /area/centcom/central_command_areas/admin)
+"blA" = (
+/obj/structure/closet/emcloset/wall/directional/south,
+/obj/item/storage/medkit/combat,
+/turf/open/floor/iron/dark,
+/area/centcom/central_command_areas/adminroom)
 "blD" = (
 /obj/effect/mapping_helpers/airlock/access/all/admin,
 /obj/machinery/door/airlock/centcom{
@@ -19362,37 +19380,10 @@
 	},
 /turf/open/floor/mineral/titanium/purple,
 /area/centcom/central_command_areas/adminroom)
-"btx" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 4
-	},
-/obj/structure/sign/flag/nanotrasen/directional/east{
-	pixel_y = 16
-	},
-/turf/open/floor/wood/parquet,
-/area/centcom/central_command_areas/adminroom)
 "btE" = (
 /obj/effect/decal/cleanable/blood/tracks,
 /turf/open/floor/grass,
 /area/centcom/central_command_areas/admin)
-"btG" = (
-/obj/item/circuitboard/machine/techfab/department/service,
-/obj/item/circuitboard/machine/techfab/department/science,
-/obj/item/circuitboard/machine/techfab/department/security,
-/obj/item/circuitboard/machine/techfab/department/medical,
-/obj/item/circuitboard/machine/techfab/department/engineering,
-/obj/item/circuitboard/machine/techfab/department/cargo,
-/obj/structure/closet/emcloset/wall/directional/south,
-/obj/item/storage/box/material{
-	pixel_x = 10;
-	pixel_y = 15
-	},
-/obj/item/stack/sheet/iron/fifty{
-	pixel_x = -9;
-	pixel_y = 15
-	},
-/turf/open/floor/plating/rust,
-/area/centcom/central_command_areas/adminroom)
 "buJ" = (
 /obj/structure/falsewall/reinforced{
 	desc = "Effectively impervious to conventional methods of destruction.";
@@ -19542,46 +19533,9 @@
 	},
 /turf/open/floor/grass,
 /area/centcom/central_command_areas/admin)
-"bEU" = (
-/obj/machinery/conveyor/auto{
-	dir = 1
-	},
-/mob/living/basic/mining/wolf{
-	faction = list("Deathsquad");
-	name = "hound";
-	desc = "A trained attack hound."
-	},
-/mob/living/basic/mining/wolf{
-	faction = list("Deathsquad");
-	name = "hound";
-	desc = "A trained attack hound."
-	},
-/mob/living/basic/mining/wolf{
-	faction = list("Deathsquad");
-	name = "hound";
-	desc = "A trained attack hound."
-	},
-/mob/living/basic/mining/wolf{
-	faction = list("Deathsquad");
-	name = "hound";
-	desc = "A trained attack hound."
-	},
-/mob/living/basic/bot/cleanbot{
-	faction = list("neutral","silicon","turret","Deathsquad")
-	},
-/obj/machinery/light/small/directional/east,
-/turf/open/floor/plating/rust,
-/area/centcom/central_command_areas/adminroom)
-"bFh" = (
+"bFF" = (
 /obj/effect/turf_decal/bot_white,
-/obj/structure/closet/crate/secure/weapon{
-	name = "ammunition crate (wt-550)"
-	},
-/obj/item/storage/toolbox/ammobox/wt550m9,
-/obj/item/storage/toolbox/ammobox/wt550m9,
-/obj/item/storage/toolbox/ammobox/wt550m9,
-/obj/item/storage/toolbox/ammobox/wt550m9laser,
-/obj/item/storage/toolbox/ammobox/wt550m9laser,
+/obj/structure/cargo_shelf,
 /turf/open/floor/iron/dark/smooth_large,
 /area/centcom/central_command_areas/ferry)
 "bFI" = (
@@ -19695,6 +19649,18 @@
 /obj/structure/shipping_container/cybersun,
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/syndicate_mothership/golden_eye)
+"bLS" = (
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 1
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 9
+	},
+/turf/open/floor/wood/parquet,
+/area/centcom/central_command_areas/adminroom)
 "bLX" = (
 /obj/structure/rack,
 /obj/item/clothing/gloves/color/orange,
@@ -19704,18 +19670,6 @@
 	},
 /turf/open/floor/bitrunning_transport,
 /area/centcom)
-"bOg" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 6
-	},
-/turf/open/floor/wood/parquet,
-/area/centcom/central_command_areas/adminroom)
-"bPk" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/turf/open/floor/iron/dark,
-/area/centcom/central_command_areas/adminroom)
 "bPF" = (
 /obj/effect/turf_decal/stripes/line,
 /obj/effect/turf_decal/stripes/line{
@@ -19730,14 +19684,6 @@
 "bQE" = (
 /turf/open/floor/catwalk_floor/iron_smooth,
 /area/centcom/syndicate_mothership/expansion_bulldozer)
-"bQW" = (
-/obj/structure/disposalpipe/trunk{
-	dir = 8
-	},
-/obj/machinery/disposal/delivery_chute,
-/obj/machinery/light/small/directional/east,
-/turf/open/floor/plating/rust,
-/area/centcom/central_command_areas/adminroom)
 "bSf" = (
 /obj/structure/hedge,
 /obj/structure/flora/bush/flowers_pp,
@@ -20063,6 +20009,13 @@
 	},
 /turf/open/floor/wood/parquet,
 /area/centcom/central_command_areas/admin)
+"cod" = (
+/obj/machinery/station_map/strategic{
+	density = 1;
+	dir = 1
+	},
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/adminroom)
 "com" = (
 /obj/machinery/light/cold/directional/east,
 /turf/open/floor/engine,
@@ -20114,6 +20067,26 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/mineral/plastitanium,
 /area/centcom/syndicate_mothership/firebase_trident)
+"cry" = (
+/obj/structure/table/reinforced/plastitaniumglass,
+/obj/item/stamp/chameleon{
+	pixel_x = 9;
+	pixel_y = 5
+	},
+/obj/item/stamp/centcom{
+	pixel_x = 9;
+	pixel_y = 0
+	},
+/obj/item/pen/fountain/captain{
+	pixel_x = -6;
+	pixel_y = 6
+	},
+/obj/item/pen/fountain{
+	pixel_x = -5;
+	pixel_y = 10
+	},
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/adminroom)
 "ctu" = (
 /turf/open/floor/wood/large,
 /area/centcom/central_command_areas/mentor)
@@ -20206,12 +20179,6 @@
 /obj/effect/turf_decal/tile/blue/half/contrasted,
 /turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/medical)
-"cyF" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/turf/closed/indestructible/riveted,
-/area/centcom/central_command_areas/adminroom)
 "cyV" = (
 /obj/structure/bloodsucker/bloodthrone,
 /obj/effect/turf_decal/siding/wood{
@@ -20234,12 +20201,6 @@
 	},
 /obj/item/clothing/gloves/combat/maid,
 /turf/open/floor/iron/textured_large,
-/area/centcom/central_command_areas/adminroom)
-"cza" = (
-/obj/structure/disposalpipe/segment{
-	dir = 2
-	},
-/turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/adminroom)
 "cAj" = (
 /obj/effect/turf_decal/siding/thinplating_new{
@@ -20380,6 +20341,15 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/carpet/red,
 /area/centcom/central_command_areas/adminroom)
+"cJX" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 5
+	},
+/obj/structure/chair/comfy/carp{
+	dir = 8
+	},
+/turf/open/floor/carpet/green,
+/area/centcom/central_command_areas/adminroom)
 "cKo" = (
 /obj/effect/turf_decal/siding/thinplating{
 	dir = 1
@@ -20479,14 +20449,6 @@
 	dir = 1
 	},
 /area/centcom/central_command_areas/evacuation)
-"cPL" = (
-/obj/structure/reagent_dispensers/cooking_oil{
-	reagent_id = /datum/reagent/consumable/nutriment/soup/stew;
-	name = "vat of service stew";
-	desc = "A heated, self-sterilising vat containing Johnson and Company's premier form of nutrition - service stew. Despite the fact it literally comes from a giant metal tank, it's pretty palatable, at least once you're used to it."
-	},
-/turf/open/floor/plating,
-/area/centcom/central_command_areas/adminroom)
 "cQu" = (
 /obj/structure/flora/bush/sparsegrass/style_2,
 /turf/open/floor/sandy_dirt,
@@ -20740,23 +20702,6 @@
 	},
 /turf/open/floor/iron/dark/herringbone,
 /area/centcom/central_command_areas/adminroom)
-"dje" = (
-/obj/structure/table/reinforced/plastitaniumglass,
-/obj/item/documents/syndicate/red{
-	pixel_x = 4;
-	pixel_y = 21
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 2
-	},
-/obj/item/reagent_containers/cup/bowl/soup/stew{
-	pixel_x = 2;
-	pixel_y = 4;
-	name = "service stew";
-	desc = "Johnson and Company-issue service stew."
-	},
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/adminroom)
 "djw" = (
 /obj/item/flashlight/flare/candle/amber,
 /turf/open/floor/lowered/iron/pool/cobble/side{
@@ -20798,12 +20743,6 @@
 	},
 /turf/open/floor/plating,
 /area/centcom/central_command_areas/adminroom)
-"dnh" = (
-/obj/structure/disposalpipe/segment{
-	dir = 6
-	},
-/turf/open/floor/iron/dark,
-/area/centcom/central_command_areas/adminroom)
 "dnC" = (
 /obj/item/canvas/twentyfour_twentyfour,
 /obj/item/canvas/twentyfour_twentyfour,
@@ -20842,32 +20781,6 @@
 /obj/structure/closet/firecloset,
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/syndicate_mothership/golden_eye)
-"dqy" = (
-/obj/structure/closet/crate/secure/gear{
-	name = "armour crate"
-	},
-/obj/item/clothing/head/helmet/swat/nanotrasen,
-/obj/item/clothing/head/helmet/swat/nanotrasen,
-/obj/item/clothing/head/helmet/swat/nanotrasen,
-/obj/item/clothing/head/helmet/swat/nanotrasen,
-/obj/item/clothing/shoes/combat/swat,
-/obj/item/clothing/shoes/combat/swat,
-/obj/item/clothing/shoes/combat/swat,
-/obj/item/clothing/shoes/combat/swat,
-/obj/item/clothing/mask/gas/sechailer/swat/ert,
-/obj/item/clothing/mask/gas/sechailer/swat/ert,
-/obj/item/clothing/mask/gas/sechailer/swat/ert,
-/obj/item/clothing/mask/gas/sechailer/swat/ert,
-/obj/item/clothing/suit/armor/bulletproof,
-/obj/item/clothing/suit/armor/bulletproof,
-/obj/item/clothing/suit/armor/bulletproof,
-/obj/item/clothing/suit/armor/bulletproof,
-/obj/item/clothing/suit/armor/vest,
-/obj/item/clothing/suit/armor/vest,
-/obj/item/clothing/suit/armor/vest,
-/obj/item/clothing/suit/armor/vest,
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/ferry)
 "dra" = (
 /obj/effect/portal/permanent{
 	layer = 2;
@@ -20977,18 +20890,6 @@
 "dxp" = (
 /obj/effect/turf_decal/lunar_sand,
 /turf/open/floor/iron/dark,
-/area/centcom/central_command_areas/adminroom)
-"dxA" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 9
-	},
-/obj/structure/dresser,
-/obj/item/flashlight/lamp/green{
-	pixel_x = -4;
-	pixel_y = 16;
-	layer = 3.4
-	},
-/turf/open/floor/wood/large,
 /area/centcom/central_command_areas/adminroom)
 "dxL" = (
 /obj/machinery/vending/cigarette/syndicate,
@@ -21156,13 +21057,6 @@
 /obj/structure/flora/bush/reed/style_2,
 /turf/open/water/arena,
 /area/centcom/central_command_areas/admin)
-"dNb" = (
-/obj/effect/turf_decal/siding/wood/corner,
-/obj/effect/turf_decal/siding/wood/corner{
-	dir = 8
-	},
-/turf/open/floor/wood/parquet,
-/area/centcom/central_command_areas/adminroom)
 "dNQ" = (
 /obj/structure/table/greyscale,
 /obj/machinery/fax/messageadmins{
@@ -21343,52 +21237,6 @@
 	},
 /turf/open/floor/wood/large,
 /area/centcom/central_command_areas/hall)
-"dYO" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 10
-	},
-/obj/structure/closet/secure_closet/wall/directional/south,
-/obj/item/modular_computer/pda/heads/ntrep,
-/obj/item/storage/backpack/satchel/leather,
-/obj/item/storage/box/survival/ert,
-/obj/item/gun/ballistic/revolver/mateba/casull/lawpin,
-/obj/item/ammo_box/a454,
-/obj/item/ammo_box/a454,
-/obj/item/ammo_box/a454,
-/obj/item/ammo_box/a454/rubber,
-/obj/item/ammo_box/a454/rubber,
-/obj/item/ammo_box/a454/rubber,
-/obj/item/ammo_box/a454/rubber,
-/obj/item/ammo_box/a454,
-/obj/item/ammo_box/a454,
-/obj/item/clothing/under/rank/centcom/ccofficerturtleneck,
-/obj/item/clothing/shoes/combat/swat/admiral,
-/obj/item/clothing/gloves/combat,
-/obj/item/clothing/suit/space/officer,
-/obj/item/clothing/head/helmet/space/beret,
-/obj/item/tank/internals/emergency_oxygen/double,
-/obj/item/clothing/glasses/hud/security/sunglasses/eyepatch,
-/obj/item/flashlight/seclite,
-/obj/item/knife/combat,
-/obj/item/melee/energy/sword/saber/red,
-/obj/item/storage/belt/sabre,
-/obj/item/mod/control/pre_equipped/apocryphal/elite,
-/obj/item/gun/energy/pulse/pistol/m1911{
-	name = "pulse machine-pistol";
-	desc = "A modification of the M1911-P, with a further-upgraded pulse core to maximise damage to targets!";
-	burst_size = 3;
-	fire_delay = 2;
-	projectile_damage_multiplier = 1.3
-	},
-/obj/item/gun/ballistic/automatic/pistol/whispering_jester_45/toyota,
-/obj/item/radio/headset/headset_cent/alt{
-	use_command = 1;
-	command = 1
-	},
-/obj/item/encryptionkey/heads/captain,
-/obj/machinery/light/small/directional/west,
-/turf/open/floor/wood/large,
-/area/centcom/central_command_areas/adminroom)
 "dZm" = (
 /obj/structure/lattice/catwalk,
 /obj/structure/canister_frame/machine/finished_canister_frame,
@@ -21505,17 +21353,6 @@
 /obj/machinery/quantum_server/tutorial/solo_1,
 /turf/open/floor/iron/dark/textured,
 /area/centcom/central_command_areas/hall/tutorial_chamber)
-"epX" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 1
-	},
-/obj/structure/table/wood/fancy/orange,
-/obj/item/flashlight/lamp/green{
-	pixel_x = -2;
-	pixel_y = 8
-	},
-/turf/open/floor/carpet/green,
-/area/centcom/central_command_areas/adminroom)
 "eqk" = (
 /turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/adminroom)
@@ -21533,6 +21370,10 @@
 /obj/structure/flora/bush/fullgrass/style_2,
 /turf/open/floor/grass,
 /area/centcom/central_command_areas/admin)
+"ets" = (
+/obj/machinery/door/airlock/maintenance_hatch,
+/turf/open/floor/plating/airless,
+/area/centcom/central_command_areas/admin)
 "etE" = (
 /obj/structure/mineral_door/wood{
 	color = "543e27";
@@ -21543,6 +21384,28 @@
 	},
 /turf/open/floor/wood/large,
 /area/centcom/central_command_areas/adminroom)
+"euE" = (
+/obj/structure/closet/crate/secure/gear,
+/obj/item/storage/belt/security/webbing,
+/obj/item/storage/belt/security/webbing,
+/obj/item/storage/belt/security/webbing,
+/obj/item/storage/belt/security/webbing,
+/obj/item/grenade/frag,
+/obj/item/grenade/frag,
+/obj/item/grenade/frag,
+/obj/item/grenade/frag,
+/obj/item/grenade/flashbang,
+/obj/item/grenade/flashbang,
+/obj/item/grenade/flashbang,
+/obj/item/grenade/flashbang,
+/obj/item/grenade/chem_grenade/teargas,
+/obj/item/grenade/chem_grenade/teargas,
+/obj/item/grenade/chem_grenade/teargas,
+/obj/item/grenade/chem_grenade/teargas,
+/obj/item/storage/box/handcuffs,
+/obj/item/storage/box/handcuffs,
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/ferry)
 "evW" = (
 /obj/structure/chair/sofa/fancy/left{
 	dir = 8
@@ -21626,17 +21489,6 @@
 	},
 /turf/open/floor/iron/dark/small,
 /area/centcom)
-"ezI" = (
-/obj/structure/table/reinforced/plastitaniumglass,
-/obj/machinery/fax/messageadmins{
-	fax_name = "Addust's Office";
-	visible_to_network = 0
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/adminroom)
 "ezX" = (
 /obj/structure/table/greyscale,
 /obj/machinery/computer/pod/old/syndicate{
@@ -21716,6 +21568,15 @@
 /obj/effect/turf_decal/siding/dark/corner,
 /turf/open/floor/iron/dark/herringbone,
 /area/centcom/central_command_areas/adminroom)
+"eEu" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 9
+	},
+/obj/structure/chair/comfy/carp{
+	dir = 4
+	},
+/turf/open/floor/carpet/green,
+/area/centcom/central_command_areas/adminroom)
 "eEH" = (
 /obj/structure/broken_flooring/corner/directional,
 /obj/effect/decal/cleanable/dirt,
@@ -21773,6 +21634,14 @@
 /obj/structure/flora/bush/large/style_2,
 /turf/open/floor/grass,
 /area/centcom/central_command_areas/adminroom)
+"eHo" = (
+/obj/structure/table/reinforced/plastitaniumglass,
+/obj/item/documents/nanotrasen{
+	pixel_x = 9;
+	pixel_y = 6
+	},
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/adminroom)
 "eHz" = (
 /turf/closed/indestructible/fakeglass,
 /area/centcom/central_command_areas/adminroom)
@@ -21824,11 +21693,6 @@
 /turf/open/floor/lowered/iron/pool/cobble/corner{
 	dir = 8
 	},
-/area/centcom/central_command_areas/adminroom)
-"eMe" = (
-/obj/effect/turf_decal/siding/wood,
-/obj/structure/table/wood/fancy/orange,
-/turf/open/floor/carpet/green,
 /area/centcom/central_command_areas/adminroom)
 "eNq" = (
 /obj/structure/sign{
@@ -22028,6 +21892,20 @@
 /obj/item/scalpel/advanced,
 /turf/open/floor/iron/white/textured,
 /area/centcom/central_command_areas/medical)
+"eZd" = (
+/obj/structure/disposalpipe/segment{
+	dir = 2
+	},
+/obj/machinery/conveyor/auto{
+	pixel_x = -1;
+	pixel_y = 6
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/plasticflaps{
+	pixel_y = 32
+	},
+/turf/open/floor/plating,
+/area/centcom/central_command_areas/adminroom)
 "eZi" = (
 /obj/item/kirbyplants/random,
 /turf/open/floor/grass,
@@ -22175,6 +22053,21 @@
 /obj/structure/flora/bush/fullgrass/style_2,
 /turf/open/floor/grass,
 /area/centcom/central_command_areas/retirement_yard)
+"fgt" = (
+/obj/structure/table/reinforced/plastitaniumglass,
+/obj/structure/disposalpipe/segment{
+	dir = 2
+	},
+/obj/item/documents/syndicate/blue{
+	pixel_x = -11;
+	pixel_y = 0
+	},
+/obj/item/folder/documents{
+	pixel_x = 5;
+	pixel_y = 6
+	},
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/adminroom)
 "fgC" = (
 /obj/effect/turf_decal/siding/thinplating_new/light{
 	dir = 6
@@ -22337,6 +22230,19 @@
 /obj/machinery/light/directional/east,
 /turf/open/floor/iron/dark/smooth_large,
 /area/centcom/central_command_areas/mentor)
+"fxg" = (
+/obj/structure/closet/crate/internals,
+/obj/item/crowbar/power,
+/obj/item/crowbar/power,
+/obj/item/grenade/chem_grenade/smart_metalfoam,
+/obj/item/grenade/chem_grenade/smart_metalfoam,
+/obj/item/grenade/chem_grenade/smart_metalfoam,
+/obj/item/grenade/chem_grenade/smart_metalfoam,
+/obj/item/watertank/atmos,
+/obj/item/watertank/atmos,
+/obj/item/watertank/atmos,
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/ferry)
 "fxn" = (
 /obj/structure/table/wood,
 /obj/item/reagent_containers/cup/coffeepot/bluespace{
@@ -22401,57 +22307,64 @@
 /obj/item/mop,
 /turf/open/floor/iron/dark/small,
 /area/centcom)
-"fBV" = (
-/mob/living/basic/hivebot/strong{
-	faction = list("Deathsquad");
-	name = "ED-266 automated security drone";
-	health = 140;
-	ranged_attack_cooldown = 5;
-	desc = "A durable automated defence drone with twin automatic rifles on its sides.";
-	icon_dead = "ed209";
-	icon_state = "ed209";
-	icon_living = "ed209";
-	icon = 'icons/mob/silicon/aibots.dmi';
-	dir = 4
-	},
-/turf/open/floor/iron/recharge_floor,
-/area/centcom/central_command_areas/adminroom)
 "fDz" = (
 /obj/effect/turf_decal/weather/dirt{
 	dir = 9
 	},
 /turf/open/misc/sandy_dirt,
 /area/centcom/central_command_areas/admin)
+"fEa" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 10
+	},
+/obj/structure/closet/secure_closet/wall/directional/south,
+/obj/item/modular_computer/pda/heads/ntrep,
+/obj/item/storage/backpack/satchel/leather,
+/obj/item/storage/box/survival/ert,
+/obj/item/gun/ballistic/revolver/mateba/casull/lawpin,
+/obj/item/ammo_box/a454,
+/obj/item/ammo_box/a454,
+/obj/item/ammo_box/a454,
+/obj/item/ammo_box/a454/rubber,
+/obj/item/ammo_box/a454/rubber,
+/obj/item/ammo_box/a454/rubber,
+/obj/item/ammo_box/a454/rubber,
+/obj/item/ammo_box/a454,
+/obj/item/ammo_box/a454,
+/obj/item/clothing/under/rank/centcom/ccofficerturtleneck,
+/obj/item/clothing/shoes/combat/swat/admiral,
+/obj/item/clothing/gloves/combat,
+/obj/item/clothing/suit/space/officer,
+/obj/item/clothing/head/helmet/space/beret,
+/obj/item/tank/internals/emergency_oxygen/double,
+/obj/item/clothing/glasses/hud/security/sunglasses/eyepatch,
+/obj/item/flashlight/seclite,
+/obj/item/knife/combat,
+/obj/item/melee/energy/sword/saber/red,
+/obj/item/storage/belt/sabre,
+/obj/item/mod/control/pre_equipped/apocryphal/elite,
+/obj/item/gun/energy/pulse/pistol/m1911{
+	name = "pulse machine-pistol";
+	desc = "A modification of the M1911-P, with a further-upgraded pulse core to maximise damage to targets!";
+	burst_size = 3;
+	fire_delay = 2;
+	projectile_damage_multiplier = 1.3
+	},
+/obj/item/gun/ballistic/automatic/pistol/whispering_jester_45/toyota,
+/obj/item/radio/headset/headset_cent/alt{
+	use_command = 1;
+	command = 1
+	},
+/obj/item/encryptionkey/heads/captain,
+/obj/machinery/light/small/directional/west,
+/turf/open/floor/wood/large,
+/area/centcom/central_command_areas/adminroom)
 "fEp" = (
 /obj/effect/turf_decal/siding/thinplating_new/dark{
 	dir = 1
 	},
 /turf/open/floor/mineral/plastitanium,
 /area/centcom/syndicate_mothership/firebase_trident)
-"fEI" = (
-/obj/effect/turf_decal/bot_white,
-/obj/structure/closet/crate/engineering,
-/obj/item/construction/rcd/combat,
-/obj/item/construction/rcd/combat,
-/obj/item/rcd_ammo/ultra_large,
-/obj/item/rcd_ammo/ultra_large,
-/obj/item/rcd_ammo/ultra_large,
-/obj/item/rcd_ammo/ultra_large,
-/obj/item/pipe_dispenser,
-/obj/item/pipe_dispenser,
-/obj/item/construction/rtd/loaded,
-/obj/item/construction/rtd/loaded,
-/obj/item/construction/rld/mini,
-/obj/item/construction/rld/mini,
-/obj/item/storage/belt/utility/chief/full,
-/obj/item/storage/belt/utility/full/powertools/rcd,
-/obj/item/storage/belt/utility/full/engi,
-/obj/item/storage/belt/utility/full/engi,
-/obj/item/storage/belt/utility/full/engi,
-/obj/item/clothing/gloves/combat,
-/obj/item/clothing/gloves/combat,
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/ferry)
 "fEL" = (
 /obj/effect/turf_decal/siding/thinplating_new/dark{
 	dir = 8
@@ -22497,6 +22410,12 @@
 /obj/effect/turf_decal/trimline/tram/arrow_ccw,
 /turf/open/floor/wood/large,
 /area/centcom/central_command_areas/hall)
+"fGb" = (
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 6
+	},
+/turf/open/floor/stone,
+/area/centcom/central_command_areas/adminroom)
 "fGN" = (
 /obj/effect/turf_decal/siding/wood,
 /turf/open/floor/wood/tile,
@@ -22515,15 +22434,6 @@
 	},
 /turf/open/floor/mineral/plastitanium,
 /area/centcom/syndicate_mothership/firebase_trident)
-"fIp" = (
-/obj/effect/turf_decal/stripes/line,
-/obj/machinery/conveyor/auto{
-	pixel_x = -1;
-	pixel_y = 6
-	},
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/plating,
-/area/centcom/central_command_areas/adminroom)
 "fJf" = (
 /obj/structure/table/reinforced/plastitaniumglass,
 /obj/item/razor,
@@ -22681,19 +22591,6 @@
 /obj/effect/turf_decal/weather/dirt,
 /turf/open/water/arena,
 /area/centcom/central_command_areas/admin)
-"fXP" = (
-/mob/living/basic/viscerator{
-	faction = list("Deathsquad")
-	},
-/mob/living/basic/viscerator{
-	faction = list("Deathsquad")
-	},
-/mob/living/basic/viscerator{
-	faction = list("Deathsquad")
-	},
-/obj/machinery/light/small/directional/west,
-/turf/open/floor/iron/recharge_floor,
-/area/centcom/central_command_areas/adminroom)
 "fYP" = (
 /obj/vehicle/sealed/mecha/durand{
 	name = "\improper Rosie"
@@ -22771,12 +22668,6 @@
 	},
 /turf/open/floor/iron/dark/herringbone,
 /area/centcom/central_command_areas/evacuation)
-"gga" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
-/turf/open/floor/plating/airless,
-/area/centcom/central_command_areas/admin)
 "ggS" = (
 /obj/machinery/light/neon_lining{
 	icon_state = "pink2_1"
@@ -22836,18 +22727,6 @@
 	},
 /turf/open/floor/sandy_dirt,
 /area/centcom/central_command_areas/admin)
-"gjK" = (
-/obj/structure/table/reinforced/plastitaniumglass,
-/obj/item/folder/syndicate/red{
-	pixel_x = 1;
-	pixel_y = 3
-	},
-/obj/item/folder/syndicate/red{
-	pixel_x = 2;
-	pixel_y = 5
-	},
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/adminroom)
 "gjY" = (
 /obj/machinery/light/neon_lining{
 	dir = 1;
@@ -22906,11 +22785,6 @@
 	},
 /turf/open/floor/iron/white/textured,
 /area/centcom/central_command_areas/medical)
-"gnp" = (
-/obj/structure/lattice/catwalk,
-/obj/structure/marker_beacon/burgundy,
-/turf/open/space/basic,
-/area/space/nearstation)
 "gnB" = (
 /obj/structure/table/greyscale,
 /obj/item/paper_bin{
@@ -22934,17 +22808,6 @@
 "goc" = (
 /obj/structure/fermenting_barrel,
 /turf/open/floor/fakespace,
-/area/centcom/central_command_areas/adminroom)
-"gov" = (
-/obj/effect/mapping_helpers/requests_console/announcement,
-/obj/effect/mapping_helpers/requests_console/assistance,
-/obj/effect/mapping_helpers/requests_console/information,
-/obj/effect/mapping_helpers/requests_console/supplies,
-/obj/machinery/requests_console/directional/west{
-	department = "Central Command Special Operations";
-	name = "CentCom Requests Console"
-	},
-/turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/adminroom)
 "gpy" = (
 /obj/machinery/light/floor/has_bulb,
@@ -23359,6 +23222,22 @@
 /obj/item/food/grown/coconut,
 /turf/open/misc/beach/sand,
 /area/centcom/central_command_areas/adminroom)
+"gLg" = (
+/obj/effect/turf_decal/stripes/line{
+	dir = 8
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 4
+	},
+/obj/machinery/door/poddoor/shutters{
+	dir = 4;
+	id = "addust_office_release_the_hounds"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 6
+	},
+/turf/open/floor/plating,
+/area/centcom/central_command_areas/adminroom)
 "gMl" = (
 /obj/effect/turf_decal/siding/wideplating_new/dark{
 	dir = 6
@@ -23412,13 +23291,6 @@
 	},
 /turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/prison)
-"gOd" = (
-/obj/effect/turf_decal/siding/thinplating_new/dark,
-/obj/structure/fireplace{
-	fuel_added = 3000
-	},
-/turf/open/floor/stone,
-/area/centcom/central_command_areas/adminroom)
 "gOn" = (
 /obj/structure/table/reinforced{
 	color = "#d5c9d6"
@@ -23531,6 +23403,21 @@
 /obj/effect/spawner/random/trash/mess,
 /turf/open/floor/plating/rust,
 /area/centcom/central_command_areas/adminroom)
+"gUx" = (
+/mob/living/basic/hivebot/strong{
+	faction = list("Deathsquad");
+	name = "ED-266 automated security drone";
+	health = 140;
+	ranged_attack_cooldown = 5;
+	desc = "A durable automated defence drone with twin automatic rifles on its sides.";
+	icon_dead = "ed209";
+	icon_state = "ed209";
+	icon_living = "ed209";
+	icon = 'icons/mob/silicon/aibots.dmi';
+	dir = 4
+	},
+/turf/open/floor/iron/recharge_floor,
+/area/centcom/central_command_areas/adminroom)
 "gWc" = (
 /obj/effect/turf_decal/caution/red{
 	pixel_y = -15
@@ -23615,10 +23502,13 @@
 /obj/effect/turf_decal/floorsign/arrow,
 /turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/adminroom)
-"hbx" = (
-/obj/machinery/station_map/strategic,
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/adminroom)
+"hbG" = (
+/obj/structure/disposalpipe/segment{
+	dir = 1
+	},
+/obj/structure/lattice,
+/turf/open/space/basic,
+/area/space/nearstation)
 "hbP" = (
 /obj/item/storage/toolbox/syndicate,
 /obj/effect/decal/cleanable/blood/oil/slippery,
@@ -23750,6 +23640,12 @@
 	},
 /turf/open/floor/wood/large,
 /area/centcom/central_command_areas/kitchen)
+"hjh" = (
+/obj/structure/disposalpipe/segment{
+	dir = 2
+	},
+/turf/open/floor/iron/dark,
+/area/centcom/central_command_areas/adminroom)
 "hjV" = (
 /obj/effect/turf_decal/sand/plating,
 /obj/effect/turf_decal/sand/plating,
@@ -23949,6 +23845,19 @@
 	},
 /turf/open/floor/wood/large,
 /area/centcom/central_command_areas/kitchen)
+"hwF" = (
+/obj/effect/turf_decal/stripes/line{
+	dir = 8
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 4
+	},
+/obj/machinery/door/poddoor/shutters{
+	dir = 4;
+	id = "addust_office_release_the_hounds"
+	},
+/turf/open/floor/plating,
+/area/centcom/central_command_areas/adminroom)
 "hxs" = (
 /obj/structure/sign{
 	name = "wall";
@@ -24101,6 +24010,19 @@
 /obj/structure/bodycontainer/morgue,
 /turf/open/floor/iron/white/small,
 /area/centcom/central_command_areas/medical)
+"hBq" = (
+/mob/living/basic/viscerator{
+	faction = list("Deathsquad")
+	},
+/mob/living/basic/viscerator{
+	faction = list("Deathsquad")
+	},
+/mob/living/basic/viscerator{
+	faction = list("Deathsquad")
+	},
+/obj/machinery/light/small/directional/west,
+/turf/open/floor/iron/recharge_floor,
+/area/centcom/central_command_areas/adminroom)
 "hBT" = (
 /obj/machinery/light/floor/has_bulb,
 /turf/open/floor/carpet/neon/simple/green/nodots,
@@ -24276,21 +24198,6 @@
 	dir = 8
 	},
 /area/centcom/syndicate_mothership/golden_eye)
-"hMf" = (
-/obj/structure/table/reinforced/plastitaniumglass,
-/obj/structure/disposalpipe/segment{
-	dir = 2
-	},
-/obj/item/documents/syndicate/blue{
-	pixel_x = -11;
-	pixel_y = 0
-	},
-/obj/item/folder/documents{
-	pixel_x = 5;
-	pixel_y = 6
-	},
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/adminroom)
 "hNa" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 4
@@ -24316,17 +24223,6 @@
 /obj/machinery/newscaster/directional/east,
 /turf/open/floor/mineral/plastitanium,
 /area/centcom/syndicate_mothership/firebase_trident)
-"hOR" = (
-/obj/machinery/door/admin_rank/admin{
-	dir = 4;
-	name = "Memory Hole"
-	},
-/obj/structure/fans/tiny/forcefield{
-	color = "#276c87";
-	dir = 4
-	},
-/turf/open/floor/plating,
-/area/centcom/central_command_areas/adminroom)
 "hPF" = (
 /obj/effect/turf_decal/siding/white{
 	dir = 9
@@ -24507,14 +24403,6 @@
 /obj/effect/turf_decal/trimline/tram/arrow_ccw,
 /turf/open/floor/wood/large,
 /area/centcom/central_command_areas/hall)
-"hYU" = (
-/obj/structure/railing{
-	dir = 4
-	},
-/obj/effect/decal/cleanable/dirt,
-/obj/machinery/light/small/directional/north,
-/turf/open/floor/plating,
-/area/centcom/central_command_areas/adminroom)
 "hZA" = (
 /obj/machinery/light/directional/south,
 /obj/effect/turf_decal/stripes/red/line{
@@ -24612,20 +24500,6 @@
 	dir = 8
 	},
 /area/centcom/central_command_areas/evacuation)
-"iie" = (
-/obj/structure/table/reinforced/plastitaniumglass,
-/obj/machinery/computer/camera_advanced/syndie{
-	dir = 2;
-	icon_state = "laptop";
-	icon_screen = "seclaptop";
-	icon_keyboard = "laptop_key";
-	name = "advanced camera laptop";
-	desc = "An ultra-high-end multimodal surveillance suite on a simple laptop!";
-	pixel_x = 4;
-	pixel_y = 5
-	},
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/adminroom)
 "iiK" = (
 /obj/structure/table/reinforced,
 /obj/item/tank/jetpack/harness{
@@ -24725,19 +24599,14 @@
 /obj/machinery/light/directional/south,
 /turf/open/floor/catwalk_floor/iron_dark,
 /area/centcom/central_command_areas/adminroom)
-"ilo" = (
-/obj/machinery/light/directional/east,
-/obj/structure/closet/crate/medical,
-/obj/item/storage/medkit/expeditionary,
-/obj/item/storage/medkit/expeditionary,
-/obj/item/storage/medkit/combat,
-/obj/item/storage/medkit/surgery/cmo,
-/obj/item/storage/medkit/surgery/cmo,
-/obj/item/storage/medkit/surgery,
-/obj/item/storage/medkit/advanced,
-/obj/item/storage/medkit/advanced,
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/ferry)
+"ilM" = (
+/obj/structure/reagent_dispensers/cooking_oil{
+	reagent_id = /datum/reagent/consumable/nutriment/soup/stew;
+	name = "vat of service stew";
+	desc = "A heated, self-sterilising vat containing Johnson and Company's premier form of nutrition - service stew. Despite the fact it literally comes from a giant metal tank, it's pretty palatable, at least once you're used to it."
+	},
+/turf/open/floor/plating,
+/area/centcom/central_command_areas/adminroom)
 "ime" = (
 /obj/structure/table/abductor,
 /obj/item/storage/belt/military/abductor/full{
@@ -24958,6 +24827,11 @@
 	},
 /turf/open/floor/fakespace,
 /area/centcom/central_command_areas/adminroom)
+"iIg" = (
+/obj/effect/turf_decal/siding/wood,
+/obj/machinery/light/directional/south,
+/turf/open/floor/wood/parquet,
+/area/centcom/central_command_areas/adminroom)
 "iIq" = (
 /obj/machinery/light/small/directional/south,
 /obj/effect/turf_decal/siding/wood,
@@ -25071,6 +24945,14 @@
 /obj/effect/turf_decal/bot_red,
 /turf/open/floor/engine/insulation,
 /area/centcom/central_command_areas/adminroom)
+"iOM" = (
+/obj/structure/railing{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/machinery/light/small/directional/north,
+/turf/open/floor/plating,
+/area/centcom/central_command_areas/adminroom)
 "iPD" = (
 /obj/machinery/button/door/directional/north{
 	name = "Emergency Assistants Fuck Off Button";
@@ -25130,15 +25012,15 @@
 /obj/structure/bookcase/random,
 /turf/open/floor/wood/parquet,
 /area/centcom/central_command_areas/admin)
-"iTr" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 4
-	},
-/turf/open/floor/wood/parquet,
-/area/centcom/central_command_areas/adminroom)
 "iTH" = (
 /turf/closed/indestructible/syndicate,
 /area/centcom/syndicate_mothership/expansion_bulldozer)
+"iUj" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 6
+	},
+/turf/open/floor/carpet/green,
+/area/centcom/central_command_areas/adminroom)
 "iUK" = (
 /obj/machinery/button/door/directional/east{
 	name = "IPC Repair Shutters";
@@ -25267,6 +25149,12 @@
 /obj/machinery/light/floor/has_bulb,
 /turf/open/floor/mineral/titanium/tiled/white,
 /area/centcom/central_command_areas/kitchen)
+"jdq" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/open/floor/iron/dark,
+/area/centcom/central_command_areas/adminroom)
 "jdY" = (
 /obj/effect/turf_decal/siding/dark,
 /obj/structure/table/reinforced{
@@ -25333,6 +25221,24 @@
 	},
 /turf/open/floor/iron/dark/smooth_large,
 /area/centcom/central_command_areas/adminroom)
+"jip" = (
+/obj/structure/closet/crate/secure/weapon{
+	name = "corporate longarms crate"
+	},
+/obj/item/ammo_box/magazine/m556,
+/obj/item/ammo_box/magazine/m556,
+/obj/item/ammo_box/magazine/m556,
+/obj/item/ammo_box/magazine/m556,
+/obj/item/ammo_box/magazine/m556,
+/obj/item/ammo_box/magazine/m556,
+/obj/item/ammo_box/magazine/m556,
+/obj/item/ammo_box/magazine/m556,
+/obj/item/ammo_box/magazine/m556,
+/obj/item/gun/ballistic/automatic/ar,
+/obj/item/gun/ballistic/automatic/ar,
+/obj/item/gun/ballistic/automatic/ar,
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/ferry)
 "jiG" = (
 /obj/effect/turf_decal/syndicateemblem/middle/right,
 /turf/open/floor/mineral/plastitanium/red,
@@ -25374,6 +25280,14 @@
 	dir = 1
 	},
 /turf/open/floor/wood/large,
+/area/centcom/central_command_areas/adminroom)
+"jkW" = (
+/obj/machinery/rnd/production/omnilathe{
+	pixel_x = -2;
+	pixel_y = 14;
+	layer = 3.4
+	},
+/turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/adminroom)
 "jmi" = (
 /obj/effect/turf_decal/weather/dirt{
@@ -25433,6 +25347,17 @@
 /obj/item/highfrequencyblade/wizard,
 /turf/open/floor/grass,
 /area/centcom/central_command_areas/admin)
+"jrf" = (
+/obj/structure/table/reinforced/plastitaniumglass,
+/obj/machinery/fax/messageadmins{
+	fax_name = "Addust's Office";
+	visible_to_network = 0
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/adminroom)
 "jsm" = (
 /obj/effect/turf_decal/siding/dark{
 	dir = 10
@@ -25471,6 +25396,16 @@
 /obj/structure/closet/crate/coffin/meatcoffin,
 /turf/open/floor/carpet/red,
 /area/centcom/central_command_areas/adminroom)
+"juw" = (
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 10
+	},
+/obj/item/storage/toolbox/syndicate{
+	pixel_x = 7;
+	pixel_y = 13
+	},
+/turf/open/floor/stone,
+/area/centcom/central_command_areas/adminroom)
 "juC" = (
 /obj/structure/chair/office/tactical{
 	dir = 4
@@ -25494,17 +25429,16 @@
 /obj/structure/hedge,
 /turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/botany)
-"jvk" = (
-/obj/structure/closet/crate/internals,
-/obj/item/crowbar/power,
-/obj/item/crowbar/power,
-/obj/item/grenade/chem_grenade/smart_metalfoam,
-/obj/item/grenade/chem_grenade/smart_metalfoam,
-/obj/item/grenade/chem_grenade/smart_metalfoam,
-/obj/item/grenade/chem_grenade/smart_metalfoam,
-/obj/item/watertank/atmos,
-/obj/item/watertank/atmos,
-/obj/item/watertank/atmos,
+"jvJ" = (
+/obj/effect/turf_decal/bot_white,
+/obj/structure/closet/crate/secure/weapon{
+	name = "ammunition crate (wt-550)"
+	},
+/obj/item/storage/toolbox/ammobox/wt550m9,
+/obj/item/storage/toolbox/ammobox/wt550m9,
+/obj/item/storage/toolbox/ammobox/wt550m9,
+/obj/item/storage/toolbox/ammobox/wt550m9laser,
+/obj/item/storage/toolbox/ammobox/wt550m9laser,
 /turf/open/floor/iron/dark/smooth_large,
 /area/centcom/central_command_areas/ferry)
 "jvQ" = (
@@ -25630,11 +25564,11 @@
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/syndicate_mothership/golden_eye)
 "jFw" = (
-/turf/open/chasm/true/no_smooth{
-	name = "abyss";
-	desc = "Down at the bottom, you can hear the distant roar of CentCom's incinerators."
+/obj/effect/turf_decal/stripes/line{
+	dir = 4
 	},
-/area/centcom/central_command_areas/adminroom)
+/turf/open/floor/plating/airless,
+/area/centcom/central_command_areas/admin)
 "jFK" = (
 /obj/machinery/light/directional/north,
 /obj/effect/turf_decal/siding/wideplating_new/dark{
@@ -25647,6 +25581,20 @@
 	dir = 8
 	},
 /turf/open/floor/iron/kitchen/small,
+/area/centcom/central_command_areas/adminroom)
+"jGh" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 6
+	},
+/obj/machinery/button/door/directional/south{
+	pixel_x = -4;
+	pixel_y = -24;
+	normaldoorcontrol = 1;
+	specialfunctions = 4;
+	id = "addust_office_meeting_doors";
+	name = "Bolts"
+	},
+/turf/open/floor/wood/parquet,
 /area/centcom/central_command_areas/adminroom)
 "jHK" = (
 /obj/machinery/door/window/brigdoor/right/directional/west,
@@ -25697,6 +25645,15 @@
 /obj/effect/turf_decal/siding/wood,
 /turf/open/floor/wood/tile,
 /area/centcom/central_command_areas/admin)
+"jKw" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 9
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/open/floor/wood/parquet,
+/area/centcom/central_command_areas/adminroom)
 "jKA" = (
 /obj/structure/window/reinforced/spawner/directional/north,
 /obj/structure/window/reinforced/spawner/directional/south,
@@ -25725,6 +25682,17 @@
 	dir = 8
 	},
 /area/centcom/central_command_areas/prison)
+"jNP" = (
+/obj/effect/turf_decal/siding/wood,
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 4
+	},
+/obj/machinery/button/door/directional/south{
+	id = "addust_office_windows";
+	name = "Window Covers"
+	},
+/turf/open/floor/wood/large,
+/area/centcom/central_command_areas/adminroom)
 "jNS" = (
 /obj/structure/decorative/shelf/crates,
 /obj/effect/turf_decal/siding/wood{
@@ -25834,8 +25802,16 @@
 /turf/open/indestructible/dark,
 /area/centcom/central_command_areas/firing_range)
 "jWd" = (
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/ferry)
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/structure/table/wood/fancy/orange,
+/obj/item/reagent_containers/cup/rag{
+	pixel_x = 6;
+	pixel_y = 6
+	},
+/turf/open/floor/carpet/green,
+/area/centcom/central_command_areas/adminroom)
 "jWC" = (
 /obj/structure/window/spawner/directional/east,
 /obj/structure/window/spawner/directional/west,
@@ -25990,15 +25966,6 @@
 /obj/structure/flora/bush/fullgrass/style_random,
 /turf/open/floor/glass/reinforced/plasma,
 /area/centcom/central_command_areas/adminroom)
-"kfq" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 5
-	},
-/obj/structure/chair/comfy/carp{
-	dir = 8
-	},
-/turf/open/floor/carpet/green,
-/area/centcom/central_command_areas/adminroom)
 "kfR" = (
 /obj/structure/reagent_dispensers/fueltank,
 /obj/item/weldingtool/experimental,
@@ -26133,6 +26100,13 @@
 	},
 /turf/open/floor/emissive_test/white,
 /area/centcom/central_command_areas/adminroom)
+"krG" = (
+/obj/effect/turf_decal/siding/thinplating_new/dark,
+/obj/structure/fireplace{
+	fuel_added = 3000
+	},
+/turf/open/floor/stone,
+/area/centcom/central_command_areas/adminroom)
 "krL" = (
 /obj/structure/sign/poster/official/no_erp,
 /turf/closed/indestructible/riveted,
@@ -26174,6 +26148,16 @@
 	},
 /turf/open/floor/carpet/purple,
 /area/centcom/central_command_areas/adminroom)
+"kvn" = (
+/obj/machinery/door/poddoor/shutters{
+	dir = 1;
+	id = "addust_office_release_the_hounds"
+	},
+/obj/machinery/conveyor/auto{
+	dir = 1
+	},
+/turf/open/floor/plating/rust,
+/area/centcom/central_command_areas/adminroom)
 "kvt" = (
 /obj/structure/window/reinforced/tinted/frosted/spawner/directional/south,
 /obj/structure/window/reinforced/tinted/frosted/spawner/directional/east,
@@ -26196,13 +26180,6 @@
 	dir = 8
 	},
 /turf/open/floor/carpet/red,
-/area/centcom/central_command_areas/adminroom)
-"kvE" = (
-/obj/item/radio/intercom/command/directional/south,
-/obj/structure/chair/office/tactical{
-	dir = 1
-	},
-/turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/adminroom)
 "kwe" = (
 /obj/structure/weightmachine/weightlifter,
@@ -26358,6 +26335,18 @@
 	},
 /turf/open/floor/wood/parquet,
 /area/centcom/central_command_areas/admin)
+"kHn" = (
+/obj/machinery/light/directional/west,
+/obj/structure/closet/crate/secure/weapon{
+	name = "ammunition crate (mosin-nangant)"
+	},
+/obj/item/storage/toolbox/ammobox/a762,
+/obj/item/storage/toolbox/ammobox/a762,
+/obj/item/storage/toolbox/ammobox/a762,
+/obj/item/storage/toolbox/ammobox/a762,
+/obj/item/storage/toolbox/ammobox/a762,
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/ferry)
 "kIg" = (
 /obj/structure/window/reinforced/tinted/frosted/spawner/directional/south,
 /obj/structure/closet/crate/bin{
@@ -26653,6 +26642,19 @@
 /obj/structure/holosign/barrier/engineering,
 /turf/open/floor/wood/large,
 /area/centcom/central_command_areas/admin)
+"ldI" = (
+/obj/machinery/light/directional/east,
+/obj/structure/closet/crate/medical,
+/obj/item/storage/medkit/expeditionary,
+/obj/item/storage/medkit/expeditionary,
+/obj/item/storage/medkit/combat,
+/obj/item/storage/medkit/surgery/cmo,
+/obj/item/storage/medkit/surgery/cmo,
+/obj/item/storage/medkit/surgery,
+/obj/item/storage/medkit/advanced,
+/obj/item/storage/medkit/advanced,
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/ferry)
 "ldR" = (
 /obj/structure/flora/bush/fullgrass/style_random,
 /mob/living/basic/cow,
@@ -26729,6 +26731,22 @@
 	},
 /turf/open/misc/dirt,
 /area/centcom/central_command_areas/admin)
+"ljT" = (
+/obj/effect/turf_decal/bot_white,
+/obj/structure/closet/crate/medical,
+/obj/item/storage/medkit/frontier/stocked,
+/obj/item/storage/medkit/frontier/stocked,
+/obj/item/storage/medkit/hypospray/advanced,
+/obj/item/storage/medkit/rayne,
+/obj/item/storage/medkit/rayne,
+/obj/item/storage/medkit/surgery,
+/obj/item/storage/medkit/toxin,
+/obj/item/storage/medkit/brute,
+/obj/item/storage/medkit/fire,
+/obj/item/storage/medkit/regular,
+/obj/item/storage/medkit/regular,
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/ferry)
 "lki" = (
 /obj/effect/turf_decal/trimline/dark_blue/line,
 /obj/effect/turf_decal/trimline/dark_blue/filled/line{
@@ -26793,34 +26811,6 @@
 /obj/effect/landmark/start/commando_nukeop,
 /turf/open/floor/mineral/plastitanium,
 /area/centcom/syndicate_mothership/firebase_trident)
-"lnT" = (
-/obj/structure/fans/tiny/forcefield{
-	color = "#276c87";
-	dir = 4
-	},
-/turf/closed/indestructible/grille{
-	opacity = 0
-	},
-/area/centcom/central_command_areas/adminroom)
-"lnW" = (
-/obj/effect/turf_decal/siding/wood,
-/obj/effect/turf_decal/siding/wood/corner{
-	dir = 4
-	},
-/obj/machinery/button/door/directional/south{
-	id = "addust_office_windows";
-	name = "Window Covers"
-	},
-/turf/open/floor/wood/large,
-/area/centcom/central_command_areas/adminroom)
-"lon" = (
-/obj/machinery/rnd/production/omnilathe{
-	pixel_x = -2;
-	pixel_y = 14;
-	layer = 3.4
-	},
-/turf/open/floor/iron/dark,
-/area/centcom/central_command_areas/adminroom)
 "lpb" = (
 /obj/structure/table/reinforced{
 	color = "#606060"
@@ -26866,23 +26856,41 @@
 /obj/machinery/cassette_postbox,
 /turf/open/floor/wood/parquet,
 /area/centcom/central_command_areas/arcade)
+"ltr" = (
+/obj/effect/turf_decal/siding/wood/end{
+	dir = 1
+	},
+/obj/machinery/door/airlock/centcom{
+	name = "Map Room"
+	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/captain,
+/obj/structure/disposalpipe/segment{
+	dir = 2
+	},
+/turf/open/floor/wood/parquet,
+/area/centcom/central_command_areas/adminroom)
 "ltX" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
 	},
 /turf/open/floor/iron/dark/smooth_large,
 /area/centcom/central_command_areas/mentor)
-"lvk" = (
-/obj/effect/decal/cleanable/dirt/dust,
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
+"lvL" = (
+/obj/structure/table/reinforced/plastitaniumglass,
+/obj/item/documents/syndicate/red{
+	pixel_x = 4;
+	pixel_y = 21
 	},
-/obj/machinery/light/small/directional/west,
-/turf/open/floor/plating/rust,
-/area/centcom/central_command_areas/adminroom)
-"lwz" = (
-/obj/structure/lattice,
-/turf/closed/indestructible/riveted,
+/obj/structure/disposalpipe/segment{
+	dir = 2
+	},
+/obj/item/reagent_containers/cup/bowl/soup/stew{
+	pixel_x = 2;
+	pixel_y = 4;
+	name = "service stew";
+	desc = "Johnson and Company-issue service stew."
+	},
+/turf/open/floor/iron/dark/smooth_large,
 /area/centcom/central_command_areas/adminroom)
 "lwC" = (
 /obj/effect/turf_decal/siding/thinplating_new/dark/corner{
@@ -26984,6 +26992,15 @@
 	},
 /turf/open/floor/lowered/iron/pool/cobble,
 /area/centcom/central_command_areas/adminroom)
+"lFt" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/open/floor/wood/parquet,
+/area/centcom/central_command_areas/adminroom)
 "lFC" = (
 /obj/structure/chair/plastic{
 	dir = 8
@@ -26995,11 +27012,26 @@
 /obj/machinery/light/small/directional/east,
 /turf/open/floor/mineral/plastitanium,
 /area/centcom/central_command_areas/admin)
-"lHe" = (
-/obj/effect/turf_decal/siding/wood,
-/obj/machinery/light/directional/south,
-/turf/open/floor/wood/parquet,
-/area/centcom/central_command_areas/adminroom)
+"lHc" = (
+/obj/effect/turf_decal/bot_white,
+/obj/structure/closet/crate/secure/gear{
+	name = "alternate uniforms crate"
+	},
+/obj/item/clothing/under/rank/centcom/ccofficerturtleneck,
+/obj/item/clothing/under/rank/centcom/military,
+/obj/item/clothing/under/rank/centcom/military,
+/obj/item/clothing/under/rank/centcom/military,
+/obj/item/clothing/under/rank/centcom/officer,
+/obj/item/clothing/under/rank/centcom/officer,
+/obj/item/clothing/under/rank/centcom/officer,
+/obj/item/clothing/under/rank/centcom/officer,
+/obj/item/clothing/under/rank/centcom/officer,
+/obj/item/clothing/under/rank/centcom/official,
+/obj/item/clothing/under/rank/centcom/official,
+/obj/item/clothing/under/rank/centcom/official,
+/obj/item/clothing/under/rank/centcom/official,
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/ferry)
 "lHg" = (
 /obj/structure/meateor_fluff/eyeball,
 /turf/open/floor/lowered/iron/pool/cobble/side{
@@ -27054,6 +27086,12 @@
 "lJr" = (
 /turf/closed/indestructible/fakedoor/maintenance,
 /area/centcom/central_command_areas/adminroom)
+"lJC" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/turf/open/floor/wood/parquet,
+/area/centcom/central_command_areas/adminroom)
 "lJV" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 4
@@ -27080,11 +27118,16 @@
 /turf/open/floor/engine/cult,
 /area/centcom/central_command_areas/adminroom)
 "lMe" = (
-/obj/machinery/door/poddoor/shutters/preopen{
-	dir = 1;
-	id = "addust_office_windows"
+/obj/effect/turf_decal/siding/wood{
+	dir = 9
 	},
-/turf/closed/indestructible/fakeglass,
+/obj/structure/dresser,
+/obj/item/flashlight/lamp/green{
+	pixel_x = -4;
+	pixel_y = 16;
+	layer = 3.4
+	},
+/turf/open/floor/wood/large,
 /area/centcom/central_command_areas/adminroom)
 "lMm" = (
 /obj/structure/railing/wood{
@@ -27328,6 +27371,12 @@
 /obj/effect/turf_decal/trimline/tram/arrow_ccw,
 /turf/open/floor/wood/large,
 /area/centcom/central_command_areas/hall)
+"mgq" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/closed/indestructible/riveted,
+/area/centcom/central_command_areas/adminroom)
 "mgZ" = (
 /obj/effect/turf_decal/siding/blue{
 	dir = 1
@@ -27388,16 +27437,6 @@
 /obj/structure/flora/rock/pile/jungle/large/style_random,
 /turf/open/floor/grass,
 /area/centcom/central_command_areas/evacuation)
-"mkH" = (
-/obj/machinery/door/poddoor/shutters{
-	dir = 1;
-	id = "addust_office_release_the_hounds"
-	},
-/obj/machinery/conveyor/auto{
-	dir = 1
-	},
-/turf/open/floor/plating/rust,
-/area/centcom/central_command_areas/adminroom)
 "mle" = (
 /obj/structure/transit_tube/curved{
 	dir = 8
@@ -27429,6 +27468,13 @@
 	},
 /turf/open/floor/wood/large,
 /area/centcom/central_command_areas/adminroom)
+"mrR" = (
+/obj/machinery/door/poddoor/shutters/preopen{
+	dir = 1;
+	id = "addust_office_windows"
+	},
+/turf/closed/indestructible/fakeglass,
+/area/centcom/central_command_areas/adminroom)
 "msE" = (
 /obj/effect/spawner/random/trash/bacteria,
 /obj/effect/spawner/random/trash/garbage,
@@ -27459,6 +27505,14 @@
 	dir = 5
 	},
 /obj/machinery/light/directional/north,
+/turf/open/floor/iron/dark,
+/area/centcom/central_command_areas/adminroom)
+"muf" = (
+/obj/machinery/photocopier/gratis{
+	pixel_x = 5;
+	pixel_y = 8;
+	layer = 3.4
+	},
 /turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/adminroom)
 "mvd" = (
@@ -27544,13 +27598,6 @@
 	},
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/syndicate_mothership/firebase_trident)
-"mBL" = (
-/obj/machinery/button/door/directional/south{
-	name = "Release The Hounds";
-	id = "addust_office_release_the_hounds"
-	},
-/turf/open/floor/iron/dark,
-/area/centcom/central_command_areas/adminroom)
 "mCs" = (
 /obj/effect/turf_decal/siding/wideplating_new/dark{
 	dir = 1
@@ -27600,14 +27647,6 @@
 /obj/item/chair/wood,
 /obj/structure/window/reinforced/tinted/spawner/directional/south,
 /turf/open/floor/carpet/grimey,
-/area/centcom/central_command_areas/adminroom)
-"mGe" = (
-/obj/machinery/photocopier/gratis{
-	pixel_x = 5;
-	pixel_y = 8;
-	layer = 3.4
-	},
-/turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/adminroom)
 "mHb" = (
 /obj/structure/falsewall/reinforced{
@@ -27702,17 +27741,6 @@
 /obj/effect/turf_decal/stripes/line,
 /turf/open/misc/dirt/station,
 /area/centcom/central_command_areas/admin)
-"mNx" = (
-/obj/effect/turf_decal/siding/wood/end{
-	dir = 4
-	},
-/obj/machinery/door/airlock/centcom{
-	dir = 4;
-	name = "Bedroom"
-	},
-/obj/effect/mapping_helpers/airlock/access/any/admin/captain,
-/turf/open/floor/wood/large,
-/area/centcom/central_command_areas/adminroom)
 "mNY" = (
 /obj/structure/railing/wooden_fence,
 /obj/effect/turf_decal/siding/wood{
@@ -27859,6 +27887,13 @@
 /obj/structure/table/reinforced/titaniumglass,
 /turf/open/floor/iron/diagonal,
 /area/centcom/central_command_areas/mentor)
+"mWR" = (
+/obj/machinery/door/airlock/maintenance_hatch{
+	dir = 4
+	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/captain,
+/turf/open/floor/plating/rust,
+/area/centcom/central_command_areas/adminroom)
 "mZX" = (
 /obj/effect/turf_decal/tile/hot_pink/full{
 	color = "#e6a7b9"
@@ -28048,6 +28083,16 @@
 	opacity = 0
 	},
 /area/centcom/central_command_areas/admin)
+"nnL" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/machinery/light/directional/north,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/open/floor/wood/parquet,
+/area/centcom/central_command_areas/adminroom)
 "nnN" = (
 /obj/structure/flora/bush/fullgrass/style_random,
 /obj/structure/flora/bush/flowers_pp,
@@ -28111,13 +28156,6 @@
 	pixel_y = 8
 	},
 /turf/open/floor/carpet/red,
-/area/centcom/central_command_areas/adminroom)
-"nsw" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 5
-	},
-/obj/machinery/light/directional/east,
-/turf/open/floor/wood/parquet,
 /area/centcom/central_command_areas/adminroom)
 "nsT" = (
 /obj/effect/turf_decal/siding/dark_blue{
@@ -28243,6 +28281,11 @@
 	},
 /turf/closed/indestructible/fakeglass,
 /area/centcom/central_command_areas/adminroom)
+"nBE" = (
+/obj/effect/turf_decal/siding/wood,
+/obj/structure/table/wood/fancy/orange,
+/turf/open/floor/carpet/green,
+/area/centcom/central_command_areas/adminroom)
 "nCO" = (
 /obj/structure/table/greyscale,
 /obj/item/paper_bin{
@@ -28260,6 +28303,10 @@
 /obj/structure/window/reinforced/spawner/directional/south,
 /turf/open/floor/carpet/neon/simple/blue/nodots,
 /area/centcom/central_command_areas/prison)
+"nDU" = (
+/obj/structure/sign/flag/ssc/directional/north,
+/turf/open/floor/wood/large,
+/area/centcom/central_command_areas/admin)
 "nEa" = (
 /obj/effect/turf_decal/tile/blue/half/contrasted,
 /obj/machinery/vending/medical,
@@ -28278,6 +28325,19 @@
 	req_access = "cent_captain"
 	},
 /turf/open/floor/carpet/red,
+/area/centcom/central_command_areas/adminroom)
+"nGC" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/disposalpipe/trunk{
+	dir = 8
+	},
+/obj/machinery/disposal/bin{
+	name = "memory chute"
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 4
+	},
+/turf/open/floor/plating/rust,
 /area/centcom/central_command_areas/adminroom)
 "nGN" = (
 /obj/effect/spawner/random/trash/bacteria,
@@ -28345,12 +28405,6 @@
 	},
 /turf/open/floor/mineral/plastitanium,
 /area/centcom/syndicate_mothership/firebase_trident)
-"nKb" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 10
-	},
-/turf/open/floor/wood/parquet,
-/area/centcom/central_command_areas/adminroom)
 "nKh" = (
 /obj/machinery/chem_heater/withbuffer,
 /turf/open/floor/iron/dark/textured_large,
@@ -28373,6 +28427,15 @@
 /obj/effect/turf_decal/siding/wood,
 /turf/open/floor/wood/parquet,
 /area/centcom/central_command_areas/admin)
+"nQj" = (
+/obj/structure/fans/tiny/forcefield{
+	color = "#276c87";
+	dir = 4
+	},
+/turf/closed/indestructible/grille{
+	opacity = 0
+	},
+/area/centcom/central_command_areas/adminroom)
 "nQk" = (
 /obj/machinery/light/directional/south,
 /turf/open/floor/iron/dark/smooth_large,
@@ -28652,10 +28715,14 @@
 /obj/item/pai_card,
 /turf/open/floor/carpet/red,
 /area/centcom/central_command_areas/admin)
-"omC" = (
-/obj/machinery/door/airlock/maintenance_hatch,
-/turf/open/floor/plating/airless,
-/area/centcom/central_command_areas/admin)
+"omu" = (
+/obj/structure/bed,
+/obj/item/bedsheet/centcom,
+/obj/effect/turf_decal/siding/wood{
+	dir = 5
+	},
+/turf/open/floor/wood/large,
+/area/centcom/central_command_areas/adminroom)
 "onu" = (
 /obj/effect/turf_decal/delivery,
 /obj/effect/ghost_arena_corner,
@@ -28859,10 +28926,23 @@
 /turf/open/floor/iron/dark/herringbone,
 /area/centcom/central_command_areas/evacuation)
 "oEV" = (
-/obj/effect/turf_decal/bot_white,
-/obj/structure/cargo_shelf,
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/ferry)
+/obj/item/circuitboard/machine/techfab/department/service,
+/obj/item/circuitboard/machine/techfab/department/science,
+/obj/item/circuitboard/machine/techfab/department/security,
+/obj/item/circuitboard/machine/techfab/department/medical,
+/obj/item/circuitboard/machine/techfab/department/engineering,
+/obj/item/circuitboard/machine/techfab/department/cargo,
+/obj/structure/closet/emcloset/wall/directional/south,
+/obj/item/storage/box/material{
+	pixel_x = 10;
+	pixel_y = 15
+	},
+/obj/item/stack/sheet/iron/fifty{
+	pixel_x = -9;
+	pixel_y = 15
+	},
+/turf/open/floor/plating/rust,
+/area/centcom/central_command_areas/adminroom)
 "oFe" = (
 /obj/structure/table/wood/fancy/green,
 /obj/effect/turf_decal/siding/wood{
@@ -29065,6 +29145,32 @@
 /obj/machinery/fishing_portal_generator,
 /turf/open/floor/sandy_dirt,
 /area/centcom/central_command_areas/admin)
+"oWZ" = (
+/obj/structure/closet/crate/secure/gear{
+	name = "armour crate"
+	},
+/obj/item/clothing/head/helmet/swat/nanotrasen,
+/obj/item/clothing/head/helmet/swat/nanotrasen,
+/obj/item/clothing/head/helmet/swat/nanotrasen,
+/obj/item/clothing/head/helmet/swat/nanotrasen,
+/obj/item/clothing/shoes/combat/swat,
+/obj/item/clothing/shoes/combat/swat,
+/obj/item/clothing/shoes/combat/swat,
+/obj/item/clothing/shoes/combat/swat,
+/obj/item/clothing/mask/gas/sechailer/swat/ert,
+/obj/item/clothing/mask/gas/sechailer/swat/ert,
+/obj/item/clothing/mask/gas/sechailer/swat/ert,
+/obj/item/clothing/mask/gas/sechailer/swat/ert,
+/obj/item/clothing/suit/armor/bulletproof,
+/obj/item/clothing/suit/armor/bulletproof,
+/obj/item/clothing/suit/armor/bulletproof,
+/obj/item/clothing/suit/armor/bulletproof,
+/obj/item/clothing/suit/armor/vest,
+/obj/item/clothing/suit/armor/vest,
+/obj/item/clothing/suit/armor/vest,
+/obj/item/clothing/suit/armor/vest,
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/ferry)
 "oXl" = (
 /obj/effect/turf_decal/weather/dirt{
 	dir = 8;
@@ -29250,15 +29356,6 @@
 	},
 /turf/open/floor/iron/dark/smooth_large,
 /area/centcom/central_command_areas/admin)
-"pkK" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 9
-	},
-/obj/structure/chair/comfy/carp{
-	dir = 4
-	},
-/turf/open/floor/carpet/green,
-/area/centcom/central_command_areas/adminroom)
 "plB" = (
 /turf/open/floor/iron/smooth,
 /area/centcom/syndicate_mothership/golden_eye)
@@ -29286,15 +29383,6 @@
 "ppq" = (
 /obj/structure/table/reinforced/rglass,
 /turf/open/floor/carpet/lone/star,
-/area/centcom/central_command_areas/adminroom)
-"ppR" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 1
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/turf/open/floor/wood/parquet,
 /area/centcom/central_command_areas/adminroom)
 "pqX" = (
 /obj/structure/table/reinforced/plasmarglass,
@@ -29386,12 +29474,6 @@
 /obj/item/storage/box/tiziran_meats,
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/syndicate_mothership/golden_eye)
-"pxw" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 6
-	},
-/turf/open/floor/carpet/green,
-/area/centcom/central_command_areas/adminroom)
 "pyP" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 10
@@ -29622,15 +29704,6 @@
 	},
 /turf/open/floor/mineral/plastitanium,
 /area/centcom/central_command_areas/adminroom)
-"pKw" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 10
-	},
-/obj/structure/chair/comfy/carp{
-	dir = 4
-	},
-/turf/open/floor/carpet/green,
-/area/centcom/central_command_areas/adminroom)
 "pMg" = (
 /obj/effect/decal/cleanable/blood/tracks,
 /turf/open/floor/sandy_dirt,
@@ -29751,16 +29824,6 @@
 	},
 /turf/open/floor/wood/large,
 /area/centcom/central_command_areas/adminroom)
-"pPj" = (
-/obj/structure/table/reinforced/plastitaniumglass,
-/obj/item/paper_bin/carbon{
-	pixel_x = 5;
-	pixel_y = 4
-	},
-/obj/item/pen/fourcolor,
-/obj/machinery/light/directional/east,
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/adminroom)
 "pQa" = (
 /obj/item/flashlight/flare/candle/amber,
 /turf/open/floor/lowered/iron/pool/cobble/side,
@@ -29822,24 +29885,6 @@
 /obj/effect/decal/cleanable/blood/oil,
 /turf/open/floor/iron/smooth_large,
 /area/centcom/central_command_areas/evacuation/ship)
-"pWc" = (
-/obj/structure/closet/crate/secure/weapon{
-	name = "corporate longarms crate"
-	},
-/obj/item/ammo_box/magazine/m556,
-/obj/item/ammo_box/magazine/m556,
-/obj/item/ammo_box/magazine/m556,
-/obj/item/ammo_box/magazine/m556,
-/obj/item/ammo_box/magazine/m556,
-/obj/item/ammo_box/magazine/m556,
-/obj/item/ammo_box/magazine/m556,
-/obj/item/ammo_box/magazine/m556,
-/obj/item/ammo_box/magazine/m556,
-/obj/item/gun/ballistic/automatic/ar,
-/obj/item/gun/ballistic/automatic/ar,
-/obj/item/gun/ballistic/automatic/ar,
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/ferry)
 "pXo" = (
 /obj/structure/flora/bush/fullgrass/style_random,
 /turf/open/floor/grass,
@@ -29945,6 +29990,17 @@
 	},
 /turf/open/floor/carpet/red,
 /area/centcom/central_command_areas/admin)
+"qfg" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/structure/table/wood/fancy/orange,
+/obj/item/flashlight/lamp/green{
+	pixel_x = -2;
+	pixel_y = 8
+	},
+/turf/open/floor/carpet/green,
+/area/centcom/central_command_areas/adminroom)
 "qfR" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 1
@@ -30070,6 +30126,17 @@
 	dir = 1
 	},
 /area/centcom/central_command_areas/evacuation)
+"qnu" = (
+/obj/effect/turf_decal/siding/wood/end{
+	dir = 4
+	},
+/obj/machinery/door/airlock/centcom{
+	dir = 4;
+	name = "Bedroom"
+	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/captain,
+/turf/open/floor/wood/large,
+/area/centcom/central_command_areas/adminroom)
 "qon" = (
 /obj/structure/transit_tube/station/dispenser/reverse{
 	dir = 8
@@ -30120,20 +30187,6 @@
 /obj/structure/flora/grass/jungle/b/style_2,
 /turf/open/misc/dirt/jungle/dark/arena,
 /area/centcom/central_command_areas/admin)
-"qpC" = (
-/obj/structure/disposalpipe/segment{
-	dir = 2
-	},
-/obj/machinery/conveyor/auto{
-	pixel_x = -1;
-	pixel_y = 6
-	},
-/obj/effect/decal/cleanable/dirt,
-/obj/structure/plasticflaps{
-	pixel_y = 32
-	},
-/turf/open/floor/plating,
-/area/centcom/central_command_areas/adminroom)
 "qpD" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Workshop"
@@ -30152,30 +30205,22 @@
 /obj/item/kirbyplants/random,
 /turf/open/floor/iron/dark/textured_corner,
 /area/centcom/central_command_areas/evacuation)
-"qsB" = (
-/obj/structure/table/reinforced/plastitaniumglass,
-/obj/item/stamp/chameleon{
-	pixel_x = 9;
-	pixel_y = 5
-	},
-/obj/item/stamp/centcom{
-	pixel_x = 9;
-	pixel_y = 0
-	},
-/obj/item/pen/fountain/captain{
-	pixel_x = -6;
-	pixel_y = 6
-	},
-/obj/item/pen/fountain{
-	pixel_x = -5;
-	pixel_y = 10
-	},
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/adminroom)
 "qsU" = (
 /obj/machinery/photobooth/security,
 /turf/open/floor/iron/dark/small,
 /area/centcom/central_command_areas/prison)
+"qtl" = (
+/obj/structure/table/reinforced/plastitaniumglass,
+/obj/item/folder/syndicate/red{
+	pixel_x = 1;
+	pixel_y = 3
+	},
+/obj/item/folder/syndicate/red{
+	pixel_x = 2;
+	pixel_y = 5
+	},
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/adminroom)
 "qtK" = (
 /obj/structure/falsewall/reinforced,
 /turf/open/floor/mineral/plastitanium,
@@ -30533,12 +30578,6 @@
 /obj/effect/turf_decal/raven,
 /turf/open/floor/circuit/green,
 /area/centcom/central_command_areas/adminroom)
-"qTI" = (
-/obj/structure/disposalpipe/segment{
-	dir = 2
-	},
-/turf/closed/indestructible/riveted,
-/area/centcom/central_command_areas/adminroom)
 "qTM" = (
 /obj/effect/turf_decal/bot,
 /turf/open/floor/iron/dark/textured_large,
@@ -30699,28 +30738,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/engine/clockwork,
 /area/centcom/central_command_areas/adminroom)
-"rfB" = (
-/obj/structure/closet/crate/secure/gear,
-/obj/item/storage/belt/security/webbing,
-/obj/item/storage/belt/security/webbing,
-/obj/item/storage/belt/security/webbing,
-/obj/item/storage/belt/security/webbing,
-/obj/item/grenade/frag,
-/obj/item/grenade/frag,
-/obj/item/grenade/frag,
-/obj/item/grenade/frag,
-/obj/item/grenade/flashbang,
-/obj/item/grenade/flashbang,
-/obj/item/grenade/flashbang,
-/obj/item/grenade/flashbang,
-/obj/item/grenade/chem_grenade/teargas,
-/obj/item/grenade/chem_grenade/teargas,
-/obj/item/grenade/chem_grenade/teargas,
-/obj/item/grenade/chem_grenade/teargas,
-/obj/item/storage/box/handcuffs,
-/obj/item/storage/box/handcuffs,
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/ferry)
 "rgA" = (
 /obj/effect/turf_decal/siding/wood,
 /obj/effect/turf_decal/trimline/tram/arrow_cw{
@@ -30859,12 +30876,8 @@
 /turf/open/floor/iron/dark/herringbone,
 /area/centcom/central_command_areas/admin)
 "rvf" = (
-/obj/structure/table/reinforced/plastitaniumglass,
-/obj/item/documents/nanotrasen{
-	pixel_x = 9;
-	pixel_y = 6
-	},
-/turf/open/floor/iron/dark/smooth_large,
+/obj/structure/lattice,
+/turf/closed/indestructible/riveted,
 /area/centcom/central_command_areas/adminroom)
 "rwp" = (
 /obj/effect/turf_decal/siding/wood{
@@ -30903,6 +30916,17 @@
 /area/centcom/central_command_areas/adminroom)
 "ryK" = (
 /turf/open/floor/mineral/titanium/tiled,
+/area/centcom/central_command_areas/adminroom)
+"rAC" = (
+/obj/effect/mapping_helpers/requests_console/announcement,
+/obj/effect/mapping_helpers/requests_console/assistance,
+/obj/effect/mapping_helpers/requests_console/information,
+/obj/effect/mapping_helpers/requests_console/supplies,
+/obj/machinery/requests_console/directional/west{
+	department = "Central Command Special Operations";
+	name = "CentCom Requests Console"
+	},
+/turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/adminroom)
 "rAI" = (
 /obj/machinery/button/door/directional/north{
@@ -31517,6 +31541,12 @@
 /obj/item/lighter/bright,
 /turf/open/floor/carpet/red,
 /area/centcom/central_command_areas/admin)
+"slB" = (
+/obj/structure/disposalpipe/segment{
+	dir = 6
+	},
+/turf/open/floor/iron/dark,
+/area/centcom/central_command_areas/adminroom)
 "soS" = (
 /obj/structure/table/wood,
 /turf/open/floor/carpet/royalblack,
@@ -31537,22 +31567,6 @@
 	syndicate_network = 1
 	},
 /turf/open/floor/wood/large,
-/area/centcom/central_command_areas/adminroom)
-"sqF" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
-/obj/machinery/door/poddoor/shutters{
-	dir = 4;
-	id = "addust_office_release_the_hounds"
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 6
-	},
-/turf/open/floor/plating,
 /area/centcom/central_command_areas/adminroom)
 "sse" = (
 /obj/effect/turf_decal/tile/hot_pink/opposingcorners{
@@ -31673,18 +31687,6 @@
 /obj/structure/sign/poster/contraband/free_drone/directional/north,
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/syndicate_mothership/golden_eye)
-"sDu" = (
-/obj/machinery/light/directional/west,
-/obj/structure/closet/crate/secure/weapon{
-	name = "ammunition crate (mosin-nangant)"
-	},
-/obj/item/storage/toolbox/ammobox/a762,
-/obj/item/storage/toolbox/ammobox/a762,
-/obj/item/storage/toolbox/ammobox/a762,
-/obj/item/storage/toolbox/ammobox/a762,
-/obj/item/storage/toolbox/ammobox/a762,
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/ferry)
 "sDY" = (
 /obj/structure/table/reinforced/plastitaniumglass,
 /obj/machinery/dj_station,
@@ -31754,6 +31756,15 @@
 	},
 /turf/open/floor/carpet/neon/simple/green/nodots,
 /area/centcom/central_command_areas/admin)
+"sID" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/obj/structure/sign/flag/nanotrasen/directional/east{
+	pixel_y = 16
+	},
+/turf/open/floor/wood/parquet,
+/area/centcom/central_command_areas/adminroom)
 "sJe" = (
 /obj/structure/chair/office/light,
 /turf/open/floor/carpet/red,
@@ -31804,6 +31815,12 @@
 	},
 /turf/open/floor/carpet/neon/simple/green/nodots,
 /area/centcom/central_command_areas/admin)
+"sKA" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 10
+	},
+/turf/open/floor/wood/parquet,
+/area/centcom/central_command_areas/adminroom)
 "sLO" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 8
@@ -31848,19 +31865,6 @@
 	},
 /turf/open/misc/sandy_dirt,
 /area/centcom/central_command_areas/admin)
-"sPi" = (
-/obj/effect/decal/cleanable/dirt/dust,
-/obj/structure/disposalpipe/trunk{
-	dir = 8
-	},
-/obj/machinery/disposal/bin{
-	name = "memory chute"
-	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
-/turf/open/floor/plating/rust,
-/area/centcom/central_command_areas/adminroom)
 "sPR" = (
 /turf/open/floor/engine/cult,
 /area/centcom/central_command_areas/adminroom)
@@ -31882,14 +31886,12 @@
 /obj/structure/shipping_container/vitezstvi,
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/syndicate_mothership/golden_eye)
-"sSr" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 9
+"sRy" = (
+/obj/item/radio/intercom/command/directional/south,
+/obj/structure/chair/office/tactical{
+	dir = 1
 	},
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/turf/open/floor/wood/parquet,
+/turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/adminroom)
 "sSL" = (
 /obj/structure/barricade/wooden/crude,
@@ -31940,12 +31942,11 @@
 	},
 /turf/open/floor/sandy_dirt,
 /area/centcom/central_command_areas/admin)
-"sVY" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 1
+"sXO" = (
+/turf/open/chasm/true/no_smooth{
+	name = "abyss";
+	desc = "Down at the bottom, you can hear the distant roar of CentCom's incinerators."
 	},
-/obj/structure/table/wood/fancy/orange,
-/turf/open/floor/carpet/green,
 /area/centcom/central_command_areas/adminroom)
 "sYg" = (
 /obj/machinery/light/neon_lining{
@@ -32103,10 +32104,6 @@
 /obj/item/clothing/suit/armor/vest,
 /turf/open/floor/iron/dark/textured_large,
 /area/centcom/syndicate_mothership/golden_eye)
-"tne" = (
-/obj/machinery/light/directional/west,
-/turf/open/floor/iron/dark,
-/area/centcom/central_command_areas/adminroom)
 "tnO" = (
 /obj/effect/turf_decal/siding/wood{
 	pixel_x = -5
@@ -32556,19 +32553,6 @@
 	},
 /turf/open/floor/mineral/plastitanium/red,
 /area/centcom)
-"tQm" = (
-/obj/machinery/door/airlock/maintenance_hatch{
-	dir = 4
-	},
-/obj/effect/mapping_helpers/airlock/access/any/admin/captain,
-/turf/open/floor/plating/rust,
-/area/centcom/central_command_areas/adminroom)
-"tQQ" = (
-/obj/effect/turf_decal/siding/thinplating_new/dark{
-	dir = 6
-	},
-/turf/open/floor/stone,
-/area/centcom/central_command_areas/adminroom)
 "tRP" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/item/clothing/suit/caution{
@@ -32598,18 +32582,6 @@
 /obj/effect/turf_decal/raven,
 /obj/machinery/light/directional/south,
 /turf/open/floor/circuit,
-/area/centcom/central_command_areas/adminroom)
-"tTl" = (
-/obj/effect/turf_decal/siding/wood/corner{
-	dir = 4
-	},
-/obj/effect/turf_decal/siding/wood/corner{
-	dir = 1
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 9
-	},
-/turf/open/floor/wood/parquet,
 /area/centcom/central_command_areas/adminroom)
 "tUh" = (
 /obj/effect/turf_decal/tile/hot_pink/full,
@@ -32679,6 +32651,14 @@
 /obj/structure/flora/bush/sparsegrass/style_2,
 /turf/open/misc/grass,
 /area/centcom)
+"tYh" = (
+/obj/structure/disposalpipe/trunk{
+	dir = 8
+	},
+/obj/machinery/disposal/delivery_chute,
+/obj/machinery/light/small/directional/east,
+/turf/open/floor/plating/rust,
+/area/centcom/central_command_areas/adminroom)
 "tYn" = (
 /obj/effect/turf_decal/siding/wood,
 /turf/open/floor/carpet/green,
@@ -32823,6 +32803,20 @@
 	},
 /turf/open/misc/asteroid,
 /area/centcom/syndicate_mothership/firebase_trident)
+"uhA" = (
+/obj/structure/table/reinforced/plastitaniumglass,
+/obj/machinery/computer/camera_advanced/syndie{
+	dir = 2;
+	icon_state = "laptop";
+	icon_screen = "seclaptop";
+	icon_keyboard = "laptop_key";
+	name = "advanced camera laptop";
+	desc = "An ultra-high-end multimodal surveillance suite on a simple laptop!";
+	pixel_x = 4;
+	pixel_y = 5
+	},
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/adminroom)
 "uhK" = (
 /obj/structure/window/reinforced/spawner/directional/west{
 	pixel_x = -4
@@ -32869,6 +32863,10 @@
 /obj/effect/decal/cleanable/garbage,
 /turf/open/misc/asteroid,
 /area/centcom/syndicate_mothership/firebase_trident)
+"upd" = (
+/obj/machinery/light/directional/west,
+/turf/open/floor/iron/dark,
+/area/centcom/central_command_areas/adminroom)
 "upf" = (
 /obj/structure/window/reinforced/spawner/directional/west,
 /obj/machinery/telecomms/message_server,
@@ -32915,6 +32913,11 @@
 /obj/machinery/light/directional/north,
 /turf/open/floor/carpet/lone/star,
 /area/centcom/central_command_areas/adminroom)
+"utc" = (
+/obj/structure/lattice/catwalk,
+/obj/structure/marker_beacon/burgundy,
+/turf/open/space/basic,
+/area/space/nearstation)
 "uuc" = (
 /obj/effect/turf_decal/siding/thinplating_new/dark/corner{
 	dir = 1
@@ -32939,6 +32942,11 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/engine/cult,
 /area/centcom/central_command_areas/adminroom)
+"uuG" = (
+/obj/machinery/light/small/directional/east,
+/obj/effect/turf_decal/stripes/corner,
+/turf/open/floor/plating/airless,
+/area/centcom/central_command_areas/admin)
 "uvD" = (
 /obj/structure/chair/office{
 	dir = 4
@@ -33022,13 +33030,6 @@
 /obj/structure/flora/bush/reed/style_2,
 /turf/open/water/arena,
 /area/centcom/central_command_areas/admin)
-"uCI" = (
-/obj/structure/disposalpipe/segment{
-	dir = 1
-	},
-/obj/structure/lattice,
-/turf/open/space/basic,
-/area/space/nearstation)
 "uDr" = (
 /obj/effect/turf_decal/plaque{
 	icon_state = "L9"
@@ -33226,6 +33227,14 @@
 /obj/item/storage/part_replacer/bluespace/tier4,
 /turf/open/floor/engine/insulation,
 /area/centcom/central_command_areas/adminroom)
+"uSl" = (
+/obj/effect/turf_decal/siding/wood/end,
+/obj/machinery/door/airlock/centcom{
+	name = "Addust's Office";
+	id_tag = "addust_office_meeting_doors"
+	},
+/turf/open/floor/wood/parquet,
+/area/centcom/central_command_areas/adminroom)
 "uSs" = (
 /obj/structure/statue/sandstone/venus{
 	dir = 1;
@@ -33255,17 +33264,13 @@
 /obj/structure/stone_tile/slab/burnt,
 /turf/open/floor/lowered/iron/pool/cobble,
 /area/centcom/central_command_areas/adminroom)
-"uUN" = (
-/mob/living/basic/viscerator{
-	faction = list("Deathsquad")
+"uUb" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/turf_decal/stripes/line{
+	dir = 4
 	},
-/mob/living/basic/viscerator{
-	faction = list("Deathsquad")
-	},
-/mob/living/basic/viscerator{
-	faction = list("Deathsquad")
-	},
-/turf/open/floor/iron/recharge_floor,
+/obj/machinery/light/small/directional/west,
+/turf/open/floor/plating/rust,
 /area/centcom/central_command_areas/adminroom)
 "uVG" = (
 /obj/effect/turf_decal/siding/wood{
@@ -33366,6 +33371,15 @@
 "vfT" = (
 /turf/closed/indestructible/rock,
 /area/centcom/syndicate_mothership/firebase_trident)
+"vge" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 10
+	},
+/obj/structure/chair/comfy/carp{
+	dir = 4
+	},
+/turf/open/floor/carpet/green,
+/area/centcom/central_command_areas/adminroom)
 "vgs" = (
 /obj/effect/turf_decal/siding/wood,
 /obj/effect/turf_decal/trimline/tram/arrow_cw{
@@ -33428,19 +33442,6 @@
 /obj/effect/turf_decal/siding/thinplating/dark,
 /turf/open/floor/iron/dark/textured,
 /area/centcom/central_command_areas/hall/tutorial_chamber)
-"vlb" = (
-/obj/effect/turf_decal/siding/wood/end{
-	dir = 1
-	},
-/obj/machinery/door/airlock/centcom{
-	name = "Map Room"
-	},
-/obj/effect/mapping_helpers/airlock/access/any/admin/captain,
-/obj/structure/disposalpipe/segment{
-	dir = 2
-	},
-/turf/open/floor/wood/parquet,
-/area/centcom/central_command_areas/adminroom)
 "vld" = (
 /obj/structure/table/reinforced,
 /obj/machinery/computer/records/medical/laptop{
@@ -33467,6 +33468,9 @@
 /obj/machinery/light/directional/north,
 /turf/open/floor/plating,
 /area/centcom/central_command_areas/adminroom)
+"vne" = (
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/ferry)
 "vnT" = (
 /obj/machinery/door/window{
 	dir = 1;
@@ -33482,19 +33486,6 @@
 	dir = 9
 	},
 /turf/open/floor/wood,
-/area/centcom/central_command_areas/adminroom)
-"voz" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
-/obj/machinery/door/poddoor/shutters{
-	dir = 4;
-	id = "addust_office_release_the_hounds"
-	},
-/turf/open/floor/plating,
 /area/centcom/central_command_areas/adminroom)
 "voA" = (
 /obj/structure/table,
@@ -33559,22 +33550,6 @@
 /obj/structure/table/wood/fancy,
 /turf/open/floor/carpet/red,
 /area/centcom/central_command_areas/admin)
-"vsd" = (
-/obj/effect/turf_decal/bot_white,
-/obj/structure/closet/crate/medical,
-/obj/item/storage/medkit/frontier/stocked,
-/obj/item/storage/medkit/frontier/stocked,
-/obj/item/storage/medkit/hypospray/advanced,
-/obj/item/storage/medkit/rayne,
-/obj/item/storage/medkit/rayne,
-/obj/item/storage/medkit/surgery,
-/obj/item/storage/medkit/toxin,
-/obj/item/storage/medkit/brute,
-/obj/item/storage/medkit/fire,
-/obj/item/storage/medkit/regular,
-/obj/item/storage/medkit/regular,
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/ferry)
 "vsr" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 1
@@ -33612,13 +33587,6 @@
 /obj/structure/flora/bush/pale/style_4,
 /turf/open/misc/dirt/jungle/dark/arena,
 /area/centcom/central_command_areas/admin)
-"vtX" = (
-/obj/effect/turf_decal/siding/wood/end,
-/obj/machinery/door/airlock/centcom{
-	name = "Addust's Office"
-	},
-/turf/open/floor/wood/parquet,
-/area/centcom/central_command_areas/adminroom)
 "vuu" = (
 /obj/machinery/computer/warrant{
 	dir = 1
@@ -33826,6 +33794,15 @@
 /obj/structure/window/reinforced/spawner/directional/east,
 /turf/open/water,
 /area/centcom/central_command_areas/adminroom)
+"vJq" = (
+/obj/effect/turf_decal/stripes/line,
+/obj/structure/railing,
+/obj/structure/railing{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/centcom/central_command_areas/adminroom)
 "vJG" = (
 /obj/effect/mapping_helpers/broken_floor,
 /obj/effect/decal/cleanable/blood/old,
@@ -34026,14 +34003,36 @@
 	},
 /turf/open/floor/fakespace,
 /area/centcom/central_command_areas/adminroom)
+"vTs" = (
+/mob/living/basic/viscerator{
+	faction = list("Deathsquad")
+	},
+/mob/living/basic/viscerator{
+	faction = list("Deathsquad")
+	},
+/mob/living/basic/viscerator{
+	faction = list("Deathsquad")
+	},
+/turf/open/floor/iron/recharge_floor,
+/area/centcom/central_command_areas/adminroom)
 "vTt" = (
 /obj/machinery/netpod/tutorial_solo_2,
 /turf/open/floor/iron/dark/textured,
 /area/centcom/central_command_areas/hall/tutorial_chamber)
 "vTx" = (
-/obj/structure/sign/flag/terragov/directional/north,
-/turf/open/floor/wood/large,
-/area/centcom/central_command_areas/admin)
+/obj/effect/turf_decal/siding/wood/corner,
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 8
+	},
+/turf/open/floor/wood/parquet,
+/area/centcom/central_command_areas/adminroom)
+"vUt" = (
+/obj/structure/disposalpipe/segment{
+	dir = 6
+	},
+/obj/structure/lattice,
+/turf/open/space/basic,
+/area/space/nearstation)
 "vUQ" = (
 /obj/structure/bed/dogbed{
 	name = "pet bed";
@@ -34261,26 +34260,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/engine/cult,
 /area/centcom/central_command_areas/adminroom)
-"wkD" = (
-/obj/effect/turf_decal/bot_white,
-/obj/structure/closet/crate/secure/gear{
-	name = "alternate uniforms crate"
-	},
-/obj/item/clothing/under/rank/centcom/ccofficerturtleneck,
-/obj/item/clothing/under/rank/centcom/military,
-/obj/item/clothing/under/rank/centcom/military,
-/obj/item/clothing/under/rank/centcom/military,
-/obj/item/clothing/under/rank/centcom/officer,
-/obj/item/clothing/under/rank/centcom/officer,
-/obj/item/clothing/under/rank/centcom/officer,
-/obj/item/clothing/under/rank/centcom/officer,
-/obj/item/clothing/under/rank/centcom/officer,
-/obj/item/clothing/under/rank/centcom/official,
-/obj/item/clothing/under/rank/centcom/official,
-/obj/item/clothing/under/rank/centcom/official,
-/obj/item/clothing/under/rank/centcom/official,
-/turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/ferry)
 "wkZ" = (
 /obj/machinery/light/neon_lining{
 	dir = 1;
@@ -34303,6 +34282,17 @@
 	},
 /turf/open/floor/iron/dark/herringbone,
 /area/centcom/central_command_areas/evacuation)
+"wmN" = (
+/obj/machinery/door/admin_rank/admin{
+	dir = 4;
+	name = "Memory Hole"
+	},
+/obj/structure/fans/tiny/forcefield{
+	color = "#276c87";
+	dir = 4
+	},
+/turf/open/floor/plating,
+/area/centcom/central_command_areas/adminroom)
 "wng" = (
 /obj/machinery/modular_computer/preset/id/centcom,
 /turf/open/floor/wood,
@@ -34314,6 +34304,14 @@
 	},
 /turf/open/floor/plastic,
 /area/centcom/central_command_areas/admin)
+"wnB" = (
+/obj/structure/filingcabinet{
+	density = 0;
+	pixel_x = 12;
+	pixel_y = 0
+	},
+/turf/open/floor/iron/dark,
+/area/centcom/central_command_areas/adminroom)
 "wnH" = (
 /obj/effect/decal/cleanable/blood,
 /obj/effect/turf_decal/sand/plating,
@@ -34345,10 +34343,15 @@
 /turf/open/ballpit,
 /area/centcom/central_command_areas/admin)
 "woO" = (
-/obj/machinery/light/small/directional/east,
-/obj/effect/turf_decal/stripes/corner,
-/turf/open/floor/plating/airless,
-/area/centcom/central_command_areas/admin)
+/obj/structure/table/reinforced/plastitaniumglass,
+/obj/item/paper_bin/carbon{
+	pixel_x = 5;
+	pixel_y = 4
+	},
+/obj/item/pen/fourcolor,
+/obj/machinery/light/directional/east,
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/adminroom)
 "woP" = (
 /obj/structure/railing/wood{
 	dir = 1
@@ -34357,6 +34360,13 @@
 /area/centcom/central_command_areas/mentor)
 "wpD" = (
 /turf/open/floor/iron,
+/area/centcom/central_command_areas/adminroom)
+"wpG" = (
+/obj/machinery/button/door/directional/south{
+	name = "Release The Hounds";
+	id = "addust_office_release_the_hounds"
+	},
+/turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/adminroom)
 "wpP" = (
 /obj/structure/dresser,
@@ -34383,6 +34393,12 @@
 	},
 /turf/open/floor/plastic,
 /area/centcom/central_command_areas/admin)
+"wrl" = (
+/obj/structure/disposalpipe/segment{
+	dir = 2
+	},
+/turf/closed/indestructible/riveted,
+/area/centcom/central_command_areas/adminroom)
 "wrB" = (
 /obj/structure/railing/wooden_fence{
 	dir = 6
@@ -34447,6 +34463,13 @@
 /obj/machinery/light/warm/dim/directional/south,
 /turf/open/floor/mineral/plastitanium,
 /area/centcom/syndicate_mothership/firebase_trident)
+"wyR" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 5
+	},
+/obj/machinery/light/directional/east,
+/turf/open/floor/wood/parquet,
+/area/centcom/central_command_areas/adminroom)
 "wzh" = (
 /obj/structure/chair/office/tactical{
 	dir = 4
@@ -34670,6 +34693,30 @@
 	},
 /turf/open/floor/mineral/plastitanium,
 /area/centcom/central_command_areas/adminroom)
+"wNO" = (
+/obj/effect/turf_decal/bot_white,
+/obj/structure/closet/crate/engineering,
+/obj/item/construction/rcd/combat,
+/obj/item/construction/rcd/combat,
+/obj/item/rcd_ammo/ultra_large,
+/obj/item/rcd_ammo/ultra_large,
+/obj/item/rcd_ammo/ultra_large,
+/obj/item/rcd_ammo/ultra_large,
+/obj/item/pipe_dispenser,
+/obj/item/pipe_dispenser,
+/obj/item/construction/rtd/loaded,
+/obj/item/construction/rtd/loaded,
+/obj/item/construction/rld/mini,
+/obj/item/construction/rld/mini,
+/obj/item/storage/belt/utility/chief/full,
+/obj/item/storage/belt/utility/full/powertools/rcd,
+/obj/item/storage/belt/utility/full/engi,
+/obj/item/storage/belt/utility/full/engi,
+/obj/item/storage/belt/utility/full/engi,
+/obj/item/clothing/gloves/combat,
+/obj/item/clothing/gloves/combat,
+/turf/open/floor/iron/dark/smooth_large,
+/area/centcom/central_command_areas/ferry)
 "wPp" = (
 /obj/structure/railing/wooden_fence{
 	dir = 8
@@ -34712,14 +34759,6 @@
 	dir = 8
 	},
 /area/centcom/syndicate_mothership/golden_eye)
-"wQZ" = (
-/obj/structure/filingcabinet{
-	density = 0;
-	pixel_x = 12;
-	pixel_y = 0
-	},
-/turf/open/floor/iron/dark,
-/area/centcom/central_command_areas/adminroom)
 "wRq" = (
 /obj/structure/broken_flooring/corner/directional/west,
 /obj/effect/decal/cleanable/dirt,
@@ -34772,6 +34811,15 @@
 "wXS" = (
 /turf/open/floor/glass/reinforced,
 /area/centcom/central_command_areas/admin)
+"wYh" = (
+/obj/effect/turf_decal/stripes/line,
+/obj/machinery/conveyor/auto{
+	pixel_x = -1;
+	pixel_y = 6
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
+/area/centcom/central_command_areas/adminroom)
 "wYo" = (
 /obj/structure/window/reinforced/tinted/spawner/directional/north,
 /obj/effect/turf_decal/raven/eight,
@@ -34876,10 +34924,6 @@
 	},
 /turf/open/floor/grass,
 /area/centcom/central_command_areas/admin)
-"xgh" = (
-/obj/structure/sign/flag/ssc/directional/north,
-/turf/open/floor/wood/large,
-/area/centcom/central_command_areas/admin)
 "xgN" = (
 /obj/effect/turf_decal/vg_decals/numbers/five,
 /turf/open/floor/iron/herringbone,
@@ -34967,14 +35011,6 @@
 "xlT" = (
 /obj/structure/table/reinforced/plastitaniumglass,
 /turf/open/floor/iron/dark/smooth_large,
-/area/centcom/central_command_areas/adminroom)
-"xmg" = (
-/obj/structure/bed,
-/obj/item/bedsheet/centcom,
-/obj/effect/turf_decal/siding/wood{
-	dir = 5
-	},
-/turf/open/floor/wood/large,
 /area/centcom/central_command_areas/adminroom)
 "xno" = (
 /obj/effect/turf_decal/siding/thinplating_new/dark{
@@ -35158,16 +35194,6 @@
 /obj/structure/cable,
 /turf/open/misc/asteroid,
 /area/centcom/syndicate_mothership/firebase_trident)
-"xHl" = (
-/obj/effect/turf_decal/siding/thinplating_new/dark{
-	dir = 10
-	},
-/obj/item/storage/toolbox/syndicate{
-	pixel_x = 7;
-	pixel_y = 13
-	},
-/turf/open/floor/stone,
-/area/centcom/central_command_areas/adminroom)
 "xHG" = (
 /obj/structure/sign{
 	name = "wall";
@@ -35494,15 +35520,6 @@
 /obj/structure/easel,
 /turf/open/floor/iron/white/smooth_large,
 /area/centcom/central_command_areas/adminroom)
-"xZK" = (
-/obj/effect/turf_decal/stripes/line,
-/obj/structure/railing,
-/obj/structure/railing{
-	dir = 4
-	},
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/plating,
-/area/centcom/central_command_areas/adminroom)
 "xZW" = (
 /obj/structure/table/wood,
 /obj/item/knife/ritual,
@@ -35521,6 +35538,10 @@
 	dir = 10
 	},
 /turf/closed/indestructible/wood,
+/area/centcom/central_command_areas/admin)
+"ybg" = (
+/obj/structure/sign/flag/terragov/directional/north,
+/turf/open/floor/wood/large,
 /area/centcom/central_command_areas/admin)
 "yda" = (
 /obj/effect/turf_decal/siding/thinplating_new/dark,
@@ -48841,10 +48862,10 @@ aaa
 aaa
 ayp
 aMJ
-woO
-gga
-gga
-omC
+uuG
+jFw
+jFw
+ets
 aMJ
 aMJ
 xZe
@@ -49093,14 +49114,14 @@ aaa
 aaa
 aaa
 aaa
-gnp
+utc
 xZe
 xZe
-lwz
-hOR
+rvf
+wmN
 kpH
-lnT
-lnT
+nQj
+nQj
 kpH
 aNy
 bqQ
@@ -49354,10 +49375,10 @@ aaa
 aaa
 aaa
 kpH
-hYU
-xZK
-jFw
-jFw
+iOM
+vJq
+sXO
+sXO
 kpH
 aNy
 aNy
@@ -49608,13 +49629,13 @@ aaa
 aaa
 aaa
 aaa
-beE
-uCI
-qTI
-qpC
-fIp
-jFw
-jFw
+vUt
+hbG
+wrl
+eZd
+wYh
+sXO
+sXO
 kpH
 kcI
 oDV
@@ -49858,14 +49879,14 @@ aaa
 aaa
 aaa
 aaa
-gnp
+utc
 xZe
 xZe
-lwz
+rvf
 kpH
 kpH
 kpH
-cyF
+mgq
 kpH
 kpH
 kpH
@@ -50118,17 +50139,17 @@ aaa
 aaa
 aaa
 aaa
+mrR
 lMe
-dxA
-dYO
+fEa
 kpH
-sPi
-lvk
+nGC
+uUb
 kpH
-fBV
-uUN
-fXP
-fBV
+gUx
+vTs
+hBq
+gUx
 kpH
 ldC
 chN
@@ -50375,17 +50396,17 @@ aaa
 aaa
 aaa
 aaa
-lMe
-xmg
-lnW
+mrR
+omu
+jNP
 kpH
-cPL
-btG
+ilM
+oEV
 kpH
-sqF
-voz
-voz
-voz
+gLg
+hwF
+hwF
+hwF
 kpH
 aMc
 aMc
@@ -50629,20 +50650,20 @@ aaa
 aaa
 aaa
 aaa
-gnp
+utc
 xZe
 xZe
-lwz
+rvf
 kpH
-mNx
+qnu
 kpH
 kpH
-tQm
+mWR
 kpH
-sSr
+jKw
 hnY
 hnY
-nKb
+sKA
 kpH
 aMc
 adQ
@@ -50889,18 +50910,18 @@ aaa
 aaa
 aaa
 aaa
-lMe
-lon
+mrR
+jkW
 eqk
-tne
-gov
-eqk
+upd
+rAC
+blA
 kpH
-ppR
-pkK
-pKw
-dNb
-vtX
+lFt
+eEu
+vge
+vTx
+uSl
 aMc
 aMc
 aMc
@@ -51147,18 +51168,18 @@ aaa
 aaa
 aaa
 kpH
-xHl
+juw
 eqk
-rvf
-iie
-mBL
+eHo
+uhA
+wpG
 kpH
-bhv
-epX
-eMe
+nnL
+qfg
+nBE
 fVX
 kpH
-vTx
+ybg
 wXS
 aMc
 aOn
@@ -51400,22 +51421,22 @@ aaa
 aaa
 aaa
 aaa
-gnp
+utc
 xZe
 xZe
-lwz
-gOd
+rvf
+krG
 eqk
-gjK
-hbx
-kvE
+qtl
+cod
+sRy
 kpH
-ppR
-sVY
-eMe
-lHe
+lFt
+jWd
+nBE
+iIg
 kpH
-xgh
+nDU
 wXS
 aMc
 aOn
@@ -51661,17 +51682,17 @@ aaa
 aaa
 aaa
 kpH
-tQQ
-dnh
-hMf
-dje
-cza
-vlb
-tTl
-kfq
-pxw
-dNb
-vtX
+fGb
+slB
+fgt
+lvL
+hjh
+ltr
+bLS
+cJX
+iUj
+vTx
+uSl
 aMc
 wXS
 aMc
@@ -51917,17 +51938,17 @@ aaa
 aaa
 aaa
 aaa
-lMe
-mGe
-bPk
+mrR
+muf
+jdq
 eqk
 eqk
-wQZ
+wnB
 kpH
-nsw
-iTr
-btx
-bOg
+wyR
+lJC
+sID
+jGh
 kpH
 aMc
 aMc
@@ -52171,14 +52192,14 @@ aaa
 aaa
 aaa
 aaa
-gnp
+utc
 xZe
 xZe
-lwz
+rvf
 kpH
-ezI
-pPj
-qsB
+jrf
+woO
+cry
 kpH
 kpH
 kpH
@@ -52433,7 +52454,7 @@ aaa
 aaa
 aaa
 kpH
-cyF
+mgq
 kpH
 kpH
 kpH
@@ -52690,9 +52711,9 @@ aaa
 aaa
 aaa
 kpH
-bQW
-mkH
-bEU
+tYh
+kvn
+aes
 kpH
 aaa
 aaa
@@ -52943,10 +52964,10 @@ aaa
 aaa
 aaa
 aaa
-gnp
+utc
 xZe
 xZe
-lwz
+rvf
 kpH
 kpH
 kpH
@@ -66090,9 +66111,9 @@ vDH
 qgW
 eka
 amD
-oEV
-sDu
-oEV
+bFF
+kHn
+bFF
 amD
 avD
 axj
@@ -66347,9 +66368,9 @@ wVL
 sho
 jFk
 amD
-bFh
-rfB
-wkD
+jvJ
+euE
+lHc
 amD
 avD
 afw
@@ -66604,9 +66625,9 @@ amD
 amD
 amD
 amD
-oEV
-dqy
-oEV
+bFF
+oWZ
+bFF
 amD
 avD
 aTK
@@ -66861,9 +66882,9 @@ vDH
 qgW
 eka
 amD
-pWc
-jWd
-jWd
+jip
+vne
+vne
 avF
 avD
 aTK
@@ -67118,9 +67139,9 @@ wVL
 sho
 jFk
 amD
-oEV
-jWd
-oEV
+bFF
+vne
+bFF
 agS
 avD
 aTK
@@ -67375,9 +67396,9 @@ vxh
 vxh
 vxh
 amD
-vsd
-jvk
-fEI
+ljT
+fxg
+wNO
 amD
 avD
 afw
@@ -67632,9 +67653,9 @@ vDH
 qgW
 eka
 amD
-oEV
-ilo
-oEV
+bFF
+ldI
+bFF
 amD
 avD
 axe

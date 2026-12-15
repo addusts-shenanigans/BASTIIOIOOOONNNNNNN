@@ -169,7 +169,7 @@ GAME_VERB(/obj/item/gun/ballistic/revolver, spin, "Spin Chamber", "Object")
 	recoil = 1
 
 /obj/item/gun/ballistic/revolver/mateba/casull/lawpin
-	pin = /obj/item/firing_pin/lawbringer
+	pin = /obj/item/firing_pin/implant/mindshield
 
 /obj/item/gun/ballistic/revolver/golden
 	name = "\improper Golden revolver"
