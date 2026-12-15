@@ -21373,6 +21373,14 @@
 	pixel_x = 12;
 	pixel_y = 0
 	},
+/obj/machinery/button/door/directional/south{
+	pixel_x = -4;
+	pixel_y = -24;
+	normaldoorcontrol = 1;
+	specialfunctions = 4;
+	id = "addust_office_meeting_doors";
+	name = "Bolts"
+	},
 /turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/adminroom)
 "eru" = (
@@ -28797,7 +28805,6 @@
 	},
 /obj/structure/closet/secure_closet/wall/directional/south,
 /obj/item/modular_computer/pda/heads/ntrep,
-/obj/item/storage/backpack/satchel/leather,
 /obj/item/storage/box/survival/ert,
 /obj/item/gun/ballistic/revolver/mateba/casull/lawpin,
 /obj/item/ammo_box/a454,
@@ -28828,7 +28835,6 @@
 	fire_delay = 2;
 	projectile_damage_multiplier = 1.3
 	},
-/obj/item/gun/ballistic/automatic/pistol/whispering_jester_45/toyota,
 /obj/item/radio/headset/headset_cent/alt{
 	use_command = 1;
 	command = 1
@@ -30509,6 +30515,13 @@
 /obj/effect/turf_decal/siding/thinplating_new/dark,
 /obj/structure/fireplace{
 	fuel_added = 3000
+	},
+/obj/item/gun/ballistic/rifle/minerjdj{
+	pin = /obj/item/firing_pin/dna/dredd;
+	pixel_x = -10;
+	pixel_y = 35;
+	name = ".950 JDJ 'Solace' anti-everything rifle";
+	desc = "Sometimes, standard munitions just aren't up to snuff. You really hope you'll never have to use this, but Time is a cruel mistress; when these times come, let this thing's ludicrously expensive ammo be your divorce papers, or something like that."
 	},
 /turf/open/floor/stone,
 /area/centcom/central_command_areas/adminroom)
@@ -34660,6 +34673,11 @@
 /obj/effect/turf_decal/siding/thinplating_new/dark{
 	dir = 6
 	},
+/obj/item/ammo_casing/minerjdj,
+/obj/item/ammo_casing/minerjdj,
+/obj/item/ammo_casing/minerjdj,
+/obj/item/ammo_casing/minerjdj,
+/obj/structure/closet/secure_closet/wall/directional/north,
 /turf/open/floor/stone,
 /area/centcom/central_command_areas/adminroom)
 "wPO" = (
@@ -34780,7 +34798,8 @@
 /obj/effect/mapping_helpers/requests_console/supplies,
 /obj/machinery/requests_console/directional/west{
 	department = "Central Command Special Operations";
-	name = "CentCom Requests Console"
+	name = "CentCom Requests Console";
+	hack_state = 1
 	},
 /turf/open/floor/iron/dark,
 /area/centcom/central_command_areas/adminroom)
@@ -35623,14 +35642,6 @@
 /obj/effect/turf_decal/siding/wood{
 	dir = 6
 	},
-/obj/machinery/button/door/directional/south{
-	pixel_x = -4;
-	pixel_y = -24;
-	normaldoorcontrol = 1;
-	specialfunctions = 4;
-	id = "addust_office_meeting_doors";
-	name = "Bolts"
-	},
 /turf/open/floor/wood/parquet,
 /area/centcom/central_command_areas/adminroom)
 "yko" = (
@@ -35644,10 +35655,9 @@
 /turf/open/floor/carpet/neon/simple/green/nodots,
 /area/centcom/central_command_areas/admin)
 "yma" = (
-/obj/machinery/station_map/strategic{
-	density = 1;
-	dir = 1;
-	current_z_level = 2
+/obj/machinery/station_map/strategic/centcom{
+	pixel_x = -16;
+	pixel_y = -12
 	},
 /turf/open/floor/iron/dark/smooth_large,
 /area/centcom/central_command_areas/adminroom)
