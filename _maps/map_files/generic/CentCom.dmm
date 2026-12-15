@@ -24176,6 +24176,9 @@
 /obj/effect/turf_decal/siding/wood{
 	dir = 6
 	},
+/obj/structure/chair/comfy/carp{
+	dir = 8
+	},
 /turf/open/floor/carpet/green,
 /area/centcom/central_command_areas/adminroom)
 "hNX" = (
@@ -29816,17 +29819,11 @@
 /turf/open/floor/grass,
 /area/centcom/central_command_areas/evacuation)
 "pXz" = (
-/mob/living/basic/hivebot/strong{
+/mob/living/basic/hivebot/range{
 	faction = list("Deathsquad");
-	name = "ED-266 automated security drone";
-	health = 140;
-	ranged_attack_cooldown = 5;
-	desc = "A durable automated defence drone with twin automatic rifles on its sides.";
-	icon_dead = "ed209";
-	icon_state = "ed209";
-	icon_living = "ed209";
-	icon = 'icons/mob/silicon/aibots.dmi';
-	dir = 4
+	name = "Pattern 2561 raider drone";
+	desc = "A retrofitted, uparmoured hivebot with twin SMGs mounted in place of its usual cutting arms. Usually found in a security position, due to their ineffectiveness at actual boarding operations.";
+	health = 120
 	},
 /turf/open/floor/iron/recharge_floor,
 /area/centcom/central_command_areas/adminroom)
