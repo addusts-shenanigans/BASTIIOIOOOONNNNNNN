@@ -431,11 +431,14 @@
 	pixel_x = -16
 	pixel_y = -16
 
-/obj/machinery/station_map/strategic/centcom
+/obj/machinery/station_map/strategic/remote
+	desc = "A virtual map table of the main station."
+
+/obj/machinery/station_map/strategic/remote/centcom
 	name = "CentCom map table"
 	desc = "A strategic map of the main station, presented via a perfectly financially reasonable (and very stylish) table with a screen on it."
 
-/obj/machinery/station_map/strategic/centcom/Initialize(mapload)
+/obj/machinery/station_map/strategic/remote/Initialize(mapload)
 	. = ..()
 	var/tracked_z_level = SSmapping.levels_by_trait(ZTRAIT_STATION)[1]
 	current_z_level = tracked_z_level

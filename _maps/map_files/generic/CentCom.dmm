@@ -35652,7 +35652,7 @@
 /turf/open/floor/carpet/neon/simple/green/nodots,
 /area/centcom/central_command_areas/admin)
 "yma" = (
-/obj/machinery/station_map/strategic/centcom{
+/obj/machinery/station_map/strategic/remote/centcom{
 	pixel_x = -16;
 	pixel_y = -12
 	},
@@ -48868,7 +48868,7 @@ aaa
 aaa
 aaa
 aaa
-ayp
+aOn
 aMJ
 bra
 shk
